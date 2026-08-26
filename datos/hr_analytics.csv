@@ -1,0 +1,1471 @@
+id_empleado;edad;genero;estado_civil;departamento;puesto;nivel_puesto;salario_mensual;años_empresa;empresas_previas;distancia_casa_km;horas_extra;satisfaccion_laboral;balance_vida_trabajo;rendimiento;rotacion
+1001;45;Masculino;Casado;I+D;Director de Investigación;4;16074;10;3;22;No;4;2;3;No
+1002;40;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2672;15;4;5;No;4;1;3;No
+1003;58;Femenino;Casado;I+D;Científico Investigador;2;5277;2;5;27;Sí;3;3;3;No
+1004;60;Femenino;Divorciado;I+D;Representante Sanitario;2;3881;2;0;28;No;1;3;3;No
+1005;42;Masculino;Soltero;Ventas;Representante de Ventas;1;2795;8;3;8;No;3;4;3;No
+1006;29;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4881;3;9;2;No;2;4;3;No
+1007;49;Masculino;Soltero;Ventas;Representante de Ventas;1;2168;0;4;15;Sí;1;3;3;Sí
+1008;26;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;8323;1;6;12;Sí;4;3;3;Sí
+1009;38;Femenino;Casado;I+D;Manager I+D;3;8242;3;4;17;No;3;1;3;No
+1010;58;Masculino;Soltero;I+D;Representante Sanitario;2;4914;2;0;1;No;3;2;3;No
+1011;57;Masculino;Casado;Ventas;Representante de Ventas;1;2192;2;6;15;Sí;1;2;4;Sí
+1012;40;Femenino;Casado;Recursos Humanos;Manager RRHH;3;9054;2;7;14;Sí;1;4;3;Sí
+1013;48;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7190;0;6;20;No;4;3;3;No
+1014;55;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4484;6;3;22;Sí;4;1;3;No
+1015;32;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5213;5;7;16;Sí;2;4;3;Sí
+1016;33;Femenino;Casado;Ventas;Manager Ventas;3;8369;6;4;29;No;4;1;3;No
+1017;42;Masculino;Soltero;I+D;Representante Sanitario;2;4422;1;9;9;Sí;3;3;3;Sí
+1018;32;Masculino;Soltero;I+D;Director de Investigación;4;12136;2;8;1;No;2;3;3;No
+1019;60;Masculino;Casado;I+D;Representante Sanitario;2;4883;5;9;28;No;2;3;4;No
+1020;49;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;5378;5;4;17;No;2;2;3;No
+1021;26;Masculino;Casado;I+D;Científico Investigador;2;5261;4;0;29;Sí;1;3;3;Sí
+1022;38;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4954;2;8;13;Sí;4;4;3;Sí
+1023;41;Masculino;Soltero;Ventas;Manager Ventas;3;7094;14;4;21;No;2;2;3;Sí
+1024;33;Masculino;Divorciado;I+D;Científico Investigador;2;4202;2;5;26;No;1;1;3;No
+1025;27;Femenino;Casado;I+D;Manager I+D;3;7323;3;3;21;No;1;4;3;No
+1026;38;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7795;6;5;5;Sí;2;4;3;No
+1027;40;Masculino;Divorciado;Ventas;Manager Ventas;3;7459;4;7;10;Sí;2;1;3;No
+1028;47;Femenino;Casado;I+D;Director de Investigación;4;13097;2;2;6;No;3;2;3;No
+1029;53;Femenino;Casado;I+D;Representante Sanitario;2;4796;3;4;24;No;2;4;4;No
+1030;27;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4326;9;1;19;No;3;4;3;No
+1031;57;Masculino;Soltero;I+D;Científico Investigador;2;4891;1;1;25;No;2;4;4;No
+1032;59;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5317;0;6;13;No;2;2;3;No
+1033;32;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4830;2;9;1;Sí;4;2;3;No
+1034;54;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8904;11;9;20;No;2;2;3;No
+1035;45;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2782;0;9;25;No;2;4;3;Sí
+1036;44;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2414;28;5;15;No;3;3;4;No
+1037;36;Masculino;Soltero;I+D;Manager I+D;3;6841;4;3;14;No;3;1;3;No
+1038;48;Masculino;Soltero;Ventas;Representante de Ventas;1;2173;25;4;8;No;4;3;4;Sí
+1039;32;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2371;16;0;10;No;2;2;3;No
+1040;38;Femenino;Soltero;I+D;Representante Sanitario;2;4911;3;6;9;No;2;4;3;No
+1041;35;Masculino;Casado;Ventas;Manager Ventas;3;9338;1;7;17;Sí;3;4;3;Sí
+1042;48;Masculino;Casado;I+D;Técnico de Laboratorio;1;2963;1;8;9;No;1;3;3;No
+1043;39;Masculino;Soltero;Ventas;Representante de Ventas;1;2147;1;7;3;Sí;1;3;3;Sí
+1044;49;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;9572;7;4;11;No;1;1;3;No
+1045;25;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4332;1;2;12;No;3;4;3;No
+1046;28;Femenino;Casado;I+D;Representante Sanitario;2;5152;2;9;10;No;3;3;3;No
+1047;56;Masculino;Casado;I+D;Director de Investigación;4;12783;3;8;25;Sí;1;1;4;Sí
+1048;30;Masculino;Casado;I+D;Técnico de Laboratorio;1;2180;14;5;17;No;1;2;3;No
+1049;29;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2456;1;4;17;No;2;3;4;No
+1050;38;Masculino;Divorciado;Ventas;Representante de Ventas;1;2876;0;2;25;Sí;3;2;3;No
+1051;38;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7418;0;5;11;No;3;1;3;No
+1052;54;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2259;14;2;22;Sí;1;2;4;Sí
+1053;53;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2921;6;9;4;No;1;4;3;No
+1054;29;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;9427;1;5;7;No;4;4;4;No
+1055;40;Masculino;Casado;I+D;Científico Investigador;2;3844;1;3;21;No;3;2;3;No
+1056;59;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8836;2;1;26;Sí;4;4;3;Sí
+1057;24;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4312;0;7;14;No;2;1;3;No
+1058;26;Masculino;Casado;Ventas;Representante de Ventas;1;2452;17;3;7;No;4;4;3;No
+1059;34;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4563;9;8;24;No;1;2;3;No
+1060;52;Masculino;Casado;I+D;Manager I+D;3;7995;3;6;8;No;3;2;3;No
+1061;37;Femenino;Soltero;I+D;Manager I+D;3;8241;12;1;1;No;3;2;3;No
+1062;53;Femenino;Casado;Ventas;Manager Ventas;3;8430;1;3;24;No;4;3;4;No
+1063;43;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2532;7;4;22;No;4;2;3;No
+1064;50;Femenino;Casado;I+D;Técnico de Laboratorio;1;2738;11;2;4;No;2;1;3;No
+1065;43;Masculino;Casado;Ventas;Manager Ventas;3;8812;2;8;29;No;2;4;3;No
+1066;24;Femenino;Divorciado;I+D;Representante Sanitario;2;4518;8;4;12;No;1;4;3;No
+1067;31;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4049;2;1;24;No;1;3;4;Sí
+1068;42;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2685;2;2;3;No;1;3;3;No
+1069;37;Masculino;Divorciado;Ventas;Manager Ventas;3;8964;0;8;13;Sí;4;1;3;No
+1070;33;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2683;3;6;20;No;4;2;3;No
+1071;23;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2639;7;1;6;Sí;3;3;3;Sí
+1072;45;Femenino;Soltero;Ventas;Manager Ventas;3;7442;16;8;11;No;1;4;4;Sí
+1073;56;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4841;5;3;23;No;4;3;3;No
+1074;51;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7737;11;8;4;No;3;3;4;No
+1075;51;Masculino;Divorciado;I+D;Científico Investigador;2;5273;10;1;20;No;1;2;3;No
+1076;56;Masculino;Soltero;I+D;Manager I+D;3;8630;1;9;16;No;2;3;4;No
+1077;40;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2368;3;3;7;Sí;2;1;3;No
+1078;29;Masculino;Soltero;Ventas;Manager Ventas;3;8124;0;4;22;Sí;4;4;4;No
+1079;47;Masculino;Casado;I+D;Manager I+D;3;9170;6;1;29;No;3;2;4;No
+1080;28;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4353;17;9;11;No;2;4;4;No
+1081;51;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2584;0;0;24;Sí;3;1;3;Sí
+1082;28;Femenino;Divorciado;I+D;Representante Sanitario;2;4895;7;6;1;No;3;1;3;No
+1083;24;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2785;6;9;26;No;2;3;3;No
+1084;22;Masculino;Soltero;Ventas;Representante de Ventas;1;2277;5;0;29;No;3;3;3;Sí
+1085;57;Masculino;Divorciado;I+D;Director de Investigación;4;14669;2;7;27;No;2;3;3;No
+1086;46;Masculino;Divorciado;I+D;Manager I+D;3;9354;2;2;7;No;4;4;3;No
+1087;58;Femenino;Divorciado;I+D;Director de Investigación;4;16644;0;9;12;Sí;1;1;3;No
+1088;22;Femenino;Divorciado;I+D;Manager I+D;3;8637;1;5;7;Sí;1;2;3;No
+1089;36;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9554;0;6;27;No;4;3;3;Sí
+1090;58;Masculino;Soltero;I+D;Representante Sanitario;2;4723;5;9;23;Sí;2;4;3;No
+1091;34;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4522;0;0;7;No;2;3;3;No
+1092;29;Femenino;Soltero;I+D;Manager I+D;3;8344;12;5;10;No;2;1;3;No
+1093;26;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2226;4;6;16;Sí;2;2;3;Sí
+1094;30;Femenino;Casado;I+D;Técnico de Laboratorio;1;2476;7;5;26;No;4;1;3;No
+1095;22;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8083;3;3;8;No;1;4;4;Sí
+1096;57;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2867;4;0;9;No;3;3;4;No
+1097;56;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2788;17;8;9;Sí;3;1;4;Sí
+1098;23;Masculino;Divorciado;I+D;Científico Investigador;2;4772;0;3;2;Sí;1;4;4;Sí
+1099;44;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4371;1;6;13;Sí;4;3;3;No
+1100;30;Masculino;Casado;Ventas;Representante de Ventas;1;2288;9;6;13;No;3;2;3;No
+1101;55;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4372;0;1;23;Sí;1;1;3;No
+1102;35;Masculino;Soltero;I+D;Representante Sanitario;2;4895;0;0;23;No;4;3;3;No
+1103;25;Masculino;Casado;I+D;Manager I+D;3;7536;2;7;4;Sí;3;3;3;No
+1104;51;Masculino;Casado;I+D;Técnico de Laboratorio;1;2498;0;7;25;No;2;3;3;No
+1105;52;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2463;5;6;24;No;2;3;3;Sí
+1106;59;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;5030;1;7;12;No;4;1;3;Sí
+1107;32;Femenino;Soltero;I+D;Científico Investigador;2;5216;13;2;17;Sí;2;3;3;No
+1108;56;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8758;9;1;2;Sí;4;4;3;No
+1109;29;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4363;7;6;13;No;1;1;3;No
+1110;24;Masculino;Soltero;Ventas;Representante de Ventas;1;2504;5;7;29;No;1;3;3;Sí
+1111;35;Femenino;Divorciado;Ventas;Representante de Ventas;1;2250;11;0;18;Sí;3;1;3;Sí
+1112;34;Masculino;Casado;Ventas;Manager Ventas;3;7270;1;9;28;No;4;4;3;No
+1113;53;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7260;12;8;28;Sí;3;4;4;No
+1114;55;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2239;9;3;27;Sí;3;1;3;No
+1115;40;Masculino;Soltero;I+D;Manager I+D;3;7302;8;3;15;No;1;3;3;No
+1116;59;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7367;4;2;8;No;3;3;3;No
+1117;37;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2222;1;5;15;No;2;4;3;No
+1118;23;Masculino;Divorciado;Ventas;Representante de Ventas;1;2685;3;0;1;No;3;3;3;No
+1119;38;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2991;9;5;20;No;4;4;3;Sí
+1120;55;Femenino;Soltero;I+D;Representante Sanitario;2;5209;0;1;10;Sí;2;3;3;No
+1121;37;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2164;9;8;12;No;1;4;4;Sí
+1122;59;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2495;1;1;5;No;4;2;4;Sí
+1123;23;Masculino;Casado;I+D;Director de Investigación;4;16110;0;6;9;No;2;3;3;No
+1124;23;Masculino;Soltero;Ventas;Representante de Ventas;1;2242;0;0;23;No;4;3;3;No
+1125;47;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;5160;0;6;8;Sí;2;3;3;No
+1126;34;Masculino;Casado;I+D;Técnico de Laboratorio;1;2643;4;4;16;No;4;1;3;No
+1127;52;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2939;1;7;14;No;4;3;3;No
+1128;55;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2891;27;3;27;Sí;2;1;3;No
+1129;60;Femenino;Casado;Ventas;Representante de Ventas;1;2717;5;9;25;No;1;1;3;No
+1130;24;Masculino;Casado;I+D;Técnico de Laboratorio;1;2700;0;6;13;No;1;4;4;No
+1131;29;Masculino;Soltero;I+D;Científico Investigador;2;4160;7;5;23;No;4;1;3;No
+1132;44;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4008;13;4;21;Sí;4;1;3;No
+1133;35;Masculino;Casado;Ventas;Representante de Ventas;1;2488;8;3;13;No;1;2;3;Sí
+1134;48;Masculino;Divorciado;I+D;Científico Investigador;2;4118;0;6;5;Sí;1;3;4;No
+1135;50;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7086;13;4;16;Sí;3;1;3;No
+1136;60;Masculino;Casado;I+D;Representante Sanitario;2;4301;9;4;26;No;1;3;3;No
+1137;60;Masculino;Divorciado;I+D;Director de Investigación;4;16116;1;0;11;No;4;1;3;Sí
+1138;22;Femenino;Divorciado;I+D;Manager I+D;3;6848;0;1;22;No;2;4;3;No
+1139;38;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2381;4;4;5;No;1;2;4;No
+1140;51;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7987;1;2;13;No;3;1;3;No
+1141;34;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2571;10;1;28;No;3;3;3;No
+1142;42;Femenino;Casado;Ventas;Manager Ventas;3;7308;2;3;11;No;3;4;3;No
+1143;40;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2968;14;3;25;Sí;2;3;3;No
+1144;40;Masculino;Soltero;I+D;Científico Investigador;2;4736;5;3;19;No;1;4;3;No
+1145;46;Femenino;Soltero;Ventas;Representante de Ventas;1;2581;1;3;3;No;1;2;3;No
+1146;43;Masculino;Divorciado;Ventas;Manager Ventas;3;6824;0;2;15;No;1;4;3;Sí
+1147;52;Masculino;Casado;I+D;Manager I+D;3;8160;5;6;7;No;2;3;3;No
+1148;38;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2857;8;8;7;Sí;2;3;3;No
+1149;44;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4170;9;4;6;No;4;1;4;No
+1150;53;Femenino;Casado;Ventas;Manager Ventas;3;7783;1;3;3;No;3;4;3;No
+1151;31;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;6857;1;1;13;No;3;3;3;Sí
+1152;31;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;5363;0;1;7;No;1;1;3;No
+1153;57;Femenino;Casado;Ventas;Manager Ventas;3;6986;6;4;5;No;2;2;3;No
+1154;29;Masculino;Casado;I+D;Científico Investigador;2;5239;0;6;23;No;2;3;3;No
+1155;41;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2398;3;9;18;Sí;1;1;3;No
+1156;53;Femenino;Divorciado;Ventas;Representante de Ventas;1;2639;5;9;22;Sí;1;3;3;No
+1157;35;Femenino;Soltero;I+D;Científico Investigador;2;4894;16;8;8;No;4;4;3;No
+1158;49;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2248;2;6;17;No;3;1;3;No
+1159;45;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4523;1;4;20;No;3;4;3;No
+1160;36;Femenino;Divorciado;I+D;Científico Investigador;2;4337;6;9;27;No;3;2;3;No
+1161;43;Femenino;Soltero;I+D;Director de Investigación;4;12177;5;9;1;No;4;4;3;No
+1162;51;Masculino;Casado;I+D;Representante Sanitario;2;5137;2;9;14;No;1;1;3;No
+1163;25;Masculino;Soltero;I+D;Manager I+D;3;6926;15;5;17;No;1;3;3;Sí
+1164;34;Femenino;Casado;I+D;Representante Sanitario;2;4853;11;2;10;No;3;1;4;No
+1165;44;Masculino;Casado;Ventas;Representante de Ventas;1;2399;1;4;12;No;3;4;3;No
+1166;29;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2293;1;7;16;No;4;4;3;No
+1167;39;Masculino;Soltero;I+D;Director de Investigación;4;15168;4;0;14;Sí;2;3;3;Sí
+1168;33;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4729;8;0;27;No;2;2;3;No
+1169;52;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4321;0;6;16;No;3;1;3;Sí
+1170;35;Femenino;Soltero;I+D;Científico Investigador;2;4632;7;4;8;Sí;4;3;3;No
+1171;55;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2340;6;4;23;No;3;3;3;No
+1172;39;Femenino;Soltero;Ventas;Manager Ventas;3;9218;1;0;28;Sí;2;3;3;No
+1173;55;Femenino;Soltero;I+D;Director de Investigación;4;13437;6;8;10;No;3;1;3;No
+1174;32;Masculino;Divorciado;Ventas;Representante de Ventas;1;2339;16;0;29;No;2;1;3;No
+1175;33;Masculino;Casado;I+D;Representante Sanitario;2;5009;0;4;17;No;2;1;3;No
+1176;36;Masculino;Casado;Ventas;Representante de Ventas;1;2140;2;9;27;No;2;2;3;No
+1177;52;Masculino;Divorciado;I+D;Director de Investigación;4;13213;3;8;29;Sí;1;3;3;Sí
+1178;50;Femenino;Casado;I+D;Científico Investigador;2;4416;13;3;18;Sí;1;4;3;No
+1179;47;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2896;19;7;20;Sí;3;4;3;No
+1180;39;Femenino;Casado;Ventas;Manager Ventas;3;9461;3;5;16;No;2;3;3;No
+1181;53;Masculino;Casado;I+D;Manager I+D;3;8806;8;2;17;No;1;4;3;No
+1182;43;Masculino;Casado;Ventas;Representante de Ventas;1;2555;4;3;16;No;3;2;3;No
+1183;59;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2685;4;1;19;No;3;2;3;No
+1184;38;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7959;1;0;24;Sí;3;1;3;Sí
+1185;44;Masculino;Soltero;Ventas;Representante de Ventas;1;2386;1;7;24;No;3;1;4;No
+1186;45;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2956;2;0;8;No;3;1;4;No
+1187;29;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7123;4;0;6;No;4;1;3;Sí
+1188;27;Masculino;Casado;I+D;Director de Investigación;4;13597;0;3;6;Sí;2;1;3;No
+1189;26;Femenino;Casado;I+D;Manager I+D;3;9317;14;9;21;Sí;3;4;3;No
+1190;50;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4963;1;9;29;No;4;4;3;No
+1191;49;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;3870;1;5;9;No;2;1;3;No
+1192;32;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;6864;4;8;4;No;1;2;3;No
+1193;22;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2576;7;0;26;No;3;4;3;No
+1194;40;Femenino;Casado;I+D;Científico Investigador;2;4587;0;6;12;Sí;4;2;3;Sí
+1195;30;Femenino;Soltero;I+D;Científico Investigador;2;4522;2;9;28;No;1;2;3;Sí
+1196;48;Masculino;Casado;I+D;Representante Sanitario;2;4301;20;4;12;No;4;3;3;No
+1197;55;Femenino;Casado;I+D;Científico Investigador;2;5378;1;7;23;No;2;3;3;No
+1198;25;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2362;2;6;17;No;2;1;3;No
+1199;57;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;8172;10;3;15;Sí;1;2;3;No
+1200;39;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2479;0;3;9;No;4;4;3;Sí
+1201;36;Masculino;Soltero;I+D;Científico Investigador;2;4093;3;5;7;No;3;3;3;No
+1202;34;Femenino;Divorciado;Ventas;Representante de Ventas;1;2302;2;5;10;Sí;3;3;3;Sí
+1203;40;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5271;2;8;16;No;1;2;3;Sí
+1204;27;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9203;2;4;12;Sí;1;3;3;No
+1205;33;Masculino;Soltero;I+D;Representante Sanitario;2;4138;0;7;25;No;1;3;3;No
+1206;58;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5204;2;4;7;No;4;4;4;No
+1207;38;Masculino;Casado;Ventas;Representante de Ventas;1;2308;0;1;18;No;3;2;3;No
+1208;44;Femenino;Casado;I+D;Técnico de Laboratorio;1;2673;9;5;15;No;3;3;3;No
+1209;47;Femenino;Divorciado;Ventas;Manager Ventas;3;7027;3;8;6;No;3;2;3;Sí
+1210;50;Masculino;Divorciado;Ventas;Representante de Ventas;1;2895;3;2;26;No;1;3;3;Sí
+1211;54;Femenino;Soltero;I+D;Manager I+D;3;6944;13;0;12;No;3;4;3;No
+1212;48;Femenino;Divorciado;I+D;Director de Investigación;4;14619;6;0;11;No;2;2;3;No
+1213;46;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2807;0;2;20;No;1;3;3;Sí
+1214;31;Masculino;Divorciado;Ventas;Manager Ventas;3;7127;17;9;3;Sí;3;4;3;No
+1215;44;Femenino;Casado;I+D;Técnico de Laboratorio;1;2478;1;4;2;No;4;3;3;No
+1216;42;Femenino;Casado;Ventas;Manager Ventas;3;6917;0;2;6;No;1;2;3;Sí
+1217;42;Femenino;Casado;I+D;Manager I+D;3;8711;8;8;24;Sí;2;3;3;Sí
+1218;34;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2394;4;7;22;No;2;2;3;No
+1219;58;Masculino;Divorciado;I+D;Científico Investigador;2;4706;3;2;25;No;4;2;3;No
+1220;54;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2941;1;8;5;No;4;3;3;Sí
+1221;45;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2392;4;5;18;No;1;4;3;No
+1222;32;Masculino;Divorciado;I+D;Manager I+D;3;6936;1;6;16;No;1;1;3;Sí
+1223;38;Femenino;Soltero;Ventas;Representante de Ventas;1;2716;13;3;8;Sí;2;4;3;No
+1224;25;Femenino;Divorciado;I+D;Manager I+D;3;9003;1;3;25;Sí;4;4;3;No
+1225;46;Masculino;Casado;Ventas;Representante de Ventas;1;2963;12;1;26;No;1;3;3;No
+1226;51;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4073;4;4;20;No;2;4;3;No
+1227;30;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2468;10;7;22;No;4;4;3;No
+1228;42;Femenino;Casado;I+D;Director de Investigación;4;16036;7;6;11;Sí;2;1;3;Sí
+1229;41;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2831;7;6;10;No;3;4;3;Sí
+1230;40;Femenino;Divorciado;I+D;Científico Investigador;2;4809;2;5;24;No;4;1;3;No
+1231;40;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2360;1;2;25;No;1;3;3;No
+1232;33;Masculino;Casado;I+D;Técnico de Laboratorio;1;2373;1;4;12;No;1;1;3;Sí
+1233;58;Femenino;Soltero;I+D;Científico Investigador;2;4020;11;0;21;No;3;2;3;No
+1234;38;Femenino;Divorciado;I+D;Manager I+D;3;9381;10;6;28;No;4;2;3;No
+1235;58;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4097;3;8;6;Sí;2;1;3;No
+1236;60;Femenino;Soltero;I+D;Manager I+D;3;8404;0;0;27;No;1;2;3;No
+1237;49;Femenino;Divorciado;Ventas;Manager Ventas;3;8436;2;1;20;No;3;3;3;No
+1238;56;Masculino;Divorciado;Ventas;Representante de Ventas;1;2448;5;2;5;Sí;3;2;4;Sí
+1239;39;Masculino;Casado;I+D;Director de Investigación;4;13627;3;2;23;No;4;1;3;No
+1240;35;Femenino;Casado;Ventas;Manager Ventas;3;8672;9;7;9;No;4;3;3;No
+1241;56;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7887;35;6;26;No;1;2;3;No
+1242;28;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2348;1;5;27;No;3;3;3;No
+1243;34;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7917;3;9;29;No;2;1;3;No
+1244;39;Masculino;Divorciado;I+D;Director de Investigación;4;15857;3;9;16;Sí;3;2;4;No
+1245;58;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5347;2;3;22;Sí;2;3;3;Sí
+1246;34;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2681;1;8;14;No;2;3;3;No
+1247;57;Masculino;Divorciado;I+D;Director de Investigación;4;15732;0;0;22;No;1;2;3;Sí
+1248;52;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8291;13;1;8;No;3;3;3;No
+1249;23;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8549;3;3;27;No;2;3;3;No
+1250;37;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;9566;4;2;20;No;4;1;3;No
+1251;30;Masculino;Soltero;Ventas;Representante de Ventas;1;2508;14;0;19;No;2;1;3;No
+1252;30;Masculino;Soltero;I+D;Científico Investigador;2;3929;8;4;14;No;4;1;3;No
+1253;59;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2962;0;6;7;No;4;1;3;No
+1254;32;Femenino;Casado;I+D;Manager I+D;3;9020;5;1;5;No;3;1;3;No
+1255;43;Masculino;Soltero;Ventas;Representante de Ventas;1;2473;3;4;18;No;4;1;3;No
+1256;54;Masculino;Soltero;I+D;Manager I+D;3;9550;9;5;2;No;2;2;3;Sí
+1257;57;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;7767;7;6;11;Sí;4;1;3;No
+1258;44;Masculino;Casado;I+D;Director de Investigación;4;13723;7;0;22;No;3;3;3;No
+1259;55;Masculino;Casado;I+D;Manager I+D;3;8507;2;6;8;Sí;1;2;3;No
+1260;30;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4257;9;3;1;Sí;2;3;3;No
+1261;45;Masculino;Casado;I+D;Técnico de Laboratorio;1;2736;0;7;27;Sí;2;1;3;No
+1262;29;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2258;1;3;22;No;3;1;3;No
+1263;28;Masculino;Casado;Ventas;Representante de Ventas;1;2219;2;5;12;Sí;3;3;4;Sí
+1264;57;Femenino;Soltero;I+D;Científico Investigador;2;4667;0;8;2;No;3;3;3;No
+1265;39;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2611;1;4;18;No;3;3;3;No
+1266;24;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2218;10;3;7;No;2;4;3;No
+1267;49;Masculino;Casado;I+D;Representante Sanitario;2;5343;17;7;26;No;1;4;3;No
+1268;27;Masculino;Casado;I+D;Científico Investigador;2;4727;2;8;17;No;4;4;3;No
+1269;42;Femenino;Casado;I+D;Científico Investigador;2;4062;1;3;22;No;4;4;4;No
+1270;49;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4315;1;2;23;No;1;2;3;Sí
+1271;22;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2825;1;7;14;No;1;1;4;No
+1272;57;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2582;0;4;24;No;1;3;3;Sí
+1273;42;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7326;15;1;7;No;3;1;3;No
+1274;56;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7087;1;9;22;Sí;2;3;3;No
+1275;34;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2501;3;8;25;No;2;1;3;No
+1276;31;Femenino;Soltero;I+D;Manager I+D;3;7744;0;2;29;No;2;2;3;No
+1277;31;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8636;11;1;3;Sí;3;4;3;No
+1278;34;Masculino;Casado;I+D;Representante Sanitario;2;5282;7;0;27;No;2;1;3;No
+1279;58;Masculino;Divorciado;I+D;Representante Sanitario;2;4215;17;7;6;No;3;3;3;No
+1280;59;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2873;9;2;20;Sí;2;1;3;Sí
+1281;45;Femenino;Casado;Recursos Humanos;Manager RRHH;3;9377;2;6;2;Sí;1;2;3;No
+1282;23;Femenino;Soltero;I+D;Manager I+D;3;9325;1;0;17;No;4;2;3;Sí
+1283;43;Femenino;Casado;I+D;Director de Investigación;4;16565;7;0;12;No;4;1;3;No
+1284;38;Masculino;Casado;Ventas;Representante de Ventas;1;2861;2;8;12;Sí;3;4;3;No
+1285;57;Masculino;Divorciado;I+D;Manager I+D;3;8461;5;7;17;No;2;3;3;No
+1286;35;Femenino;Soltero;Ventas;Manager Ventas;3;7947;0;2;27;No;4;2;3;No
+1287;31;Femenino;Casado;I+D;Científico Investigador;2;4599;0;5;10;No;1;2;3;No
+1288;56;Masculino;Casado;I+D;Técnico de Laboratorio;1;2888;4;2;3;No;1;1;3;Sí
+1289;46;Femenino;Casado;Ventas;Representante de Ventas;1;2388;5;3;20;Sí;1;2;4;No
+1290;24;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2264;8;0;18;Sí;3;2;3;No
+1291;59;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4046;0;4;13;No;3;3;3;No
+1292;38;Masculino;Casado;Ventas;Manager Ventas;3;9115;4;0;12;No;2;4;3;No
+1293;33;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8932;1;0;27;No;1;3;4;No
+1294;45;Masculino;Casado;I+D;Técnico de Laboratorio;1;2560;0;9;27;Sí;2;4;3;No
+1295;50;Masculino;Soltero;Ventas;Representante de Ventas;1;2365;3;6;27;No;2;3;3;No
+1296;46;Masculino;Casado;I+D;Representante Sanitario;2;4892;1;5;17;Sí;1;1;4;No
+1297;57;Masculino;Casado;Recursos Humanos;Manager RRHH;3;6907;1;1;4;Sí;2;2;4;No
+1298;47;Femenino;Divorciado;Ventas;Manager Ventas;3;8391;2;1;23;No;4;4;4;No
+1299;59;Masculino;Soltero;I+D;Manager I+D;3;7915;1;6;10;No;3;1;3;No
+1300;22;Masculino;Divorciado;Ventas;Representante de Ventas;1;2980;0;0;11;No;2;2;3;Sí
+1301;41;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4624;0;1;6;Sí;1;2;3;Sí
+1302;49;Femenino;Soltero;I+D;Director de Investigación;4;14606;1;7;6;No;3;2;3;No
+1303;37;Femenino;Soltero;I+D;Representante Sanitario;2;4946;0;5;27;Sí;3;3;3;No
+1304;38;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2548;5;1;9;No;2;1;3;No
+1305;49;Femenino;Soltero;I+D;Representante Sanitario;2;4178;2;6;15;No;4;1;3;No
+1306;33;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8304;1;3;2;No;2;2;3;No
+1307;48;Masculino;Casado;I+D;Representante Sanitario;2;5312;2;1;4;No;4;4;3;No
+1308;51;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2483;6;5;5;Sí;3;1;4;No
+1309;55;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8702;12;8;17;No;2;3;3;No
+1310;58;Masculino;Casado;Ventas;Representante de Ventas;1;2980;8;8;8;No;1;4;3;No
+1311;27;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2851;7;7;8;No;2;4;3;No
+1312;28;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4862;3;2;22;No;4;4;3;No
+1313;53;Masculino;Divorciado;Ventas;Representante de Ventas;1;2768;7;2;12;No;4;4;4;No
+1314;53;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2944;4;1;21;No;2;1;3;No
+1315;46;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2964;1;4;8;No;4;2;3;No
+1316;54;Femenino;Casado;I+D;Científico Investigador;2;5351;1;3;19;No;3;4;3;No
+1317;28;Masculino;Casado;I+D;Manager I+D;3;8551;2;6;3;Sí;2;3;3;No
+1318;33;Masculino;Casado;Ventas;Manager Ventas;3;7877;14;3;18;No;4;3;3;No
+1319;37;Masculino;Casado;Ventas;Representante de Ventas;1;2241;4;8;21;No;2;2;3;No
+1320;37;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4432;7;1;19;No;2;1;3;No
+1321;57;Femenino;Casado;I+D;Director de Investigación;4;16520;2;5;19;No;1;2;4;Sí
+1322;34;Masculino;Soltero;I+D;Manager I+D;3;9291;3;6;15;No;2;4;3;No
+1323;28;Masculino;Divorciado;I+D;Representante Sanitario;2;4649;0;3;6;No;1;1;3;No
+1324;57;Femenino;Divorciado;Ventas;Manager Ventas;3;8303;1;5;16;Sí;4;1;3;No
+1325;30;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2395;10;6;8;No;1;4;3;No
+1326;53;Femenino;Casado;I+D;Científico Investigador;2;4540;5;3;16;No;1;3;3;No
+1327;32;Femenino;Casado;I+D;Director de Investigación;4;15400;2;7;18;No;1;4;3;No
+1328;29;Masculino;Divorciado;I+D;Director de Investigación;4;13871;9;8;20;Sí;3;2;3;No
+1329;54;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2289;1;0;16;No;1;4;3;No
+1330;44;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4676;22;6;11;No;2;3;3;No
+1331;46;Femenino;Casado;I+D;Técnico de Laboratorio;1;2322;2;8;7;No;1;4;3;No
+1332;29;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9528;2;9;17;No;2;2;4;No
+1333;43;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4439;2;4;17;No;1;2;3;Sí
+1334;25;Masculino;Soltero;Ventas;Manager Ventas;3;9347;0;1;12;Sí;3;3;3;No
+1335;24;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4180;0;9;13;No;4;2;3;No
+1336;50;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4123;6;5;10;No;1;2;4;No
+1337;50;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2664;12;6;7;No;1;4;3;No
+1338;55;Masculino;Casado;I+D;Manager I+D;3;8982;9;1;14;No;3;1;3;No
+1339;55;Femenino;Casado;I+D;Técnico de Laboratorio;1;2620;0;1;23;No;1;2;3;Sí
+1340;49;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4186;4;9;1;Sí;2;2;3;No
+1341;34;Masculino;Casado;I+D;Manager I+D;3;6906;0;9;17;Sí;1;3;3;Sí
+1342;36;Masculino;Divorciado;I+D;Director de Investigación;4;14929;0;0;4;Sí;1;3;3;No
+1343;44;Masculino;Casado;Ventas;Manager Ventas;3;7166;6;3;21;Sí;4;4;4;No
+1344;47;Femenino;Casado;I+D;Técnico de Laboratorio;1;2425;4;6;5;No;4;4;3;No
+1345;25;Masculino;Casado;I+D;Manager I+D;3;8692;0;8;20;No;1;2;3;No
+1346;47;Femenino;Casado;I+D;Representante Sanitario;2;3979;0;2;24;No;3;1;3;No
+1347;30;Femenino;Casado;I+D;Representante Sanitario;2;4025;27;6;23;No;4;1;3;No
+1348;26;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;3922;0;6;25;Sí;1;4;3;No
+1349;53;Femenino;Soltero;I+D;Representante Sanitario;2;5393;3;6;7;Sí;4;3;3;No
+1350;41;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2463;4;1;10;Sí;1;2;3;No
+1351;32;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2917;0;5;17;No;4;2;3;No
+1352;36;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2381;1;1;29;No;4;1;3;No
+1353;53;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2784;2;5;7;No;2;4;3;No
+1354;49;Masculino;Soltero;Ventas;Representante de Ventas;1;2316;8;9;1;No;1;1;3;No
+1355;43;Femenino;Soltero;Ventas;Manager Ventas;3;8195;4;2;7;No;1;1;3;Sí
+1356;38;Masculino;Casado;I+D;Técnico de Laboratorio;1;2846;6;1;26;No;1;4;4;No
+1357;47;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;5110;25;5;24;Sí;1;3;3;No
+1358;28;Masculino;Casado;I+D;Científico Investigador;2;5075;8;1;11;Sí;4;2;3;No
+1359;47;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2845;3;4;9;No;2;3;3;No
+1360;46;Masculino;Divorciado;I+D;Representante Sanitario;2;4158;3;1;12;No;2;4;3;No
+1361;31;Masculino;Divorciado;I+D;Científico Investigador;2;4584;5;2;3;No;3;4;3;No
+1362;40;Masculino;Divorciado;I+D;Representante Sanitario;2;4588;6;2;4;No;1;2;3;No
+1363;32;Masculino;Casado;I+D;Director de Investigación;4;16263;4;5;4;Sí;3;3;4;No
+1364;34;Femenino;Casado;I+D;Científico Investigador;2;4292;6;5;28;No;4;2;3;No
+1365;29;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9408;0;9;25;No;3;1;3;No
+1366;25;Masculino;Casado;I+D;Representante Sanitario;2;4535;3;2;13;No;1;1;3;No
+1367;52;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2711;1;2;23;No;2;1;3;No
+1368;49;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7552;0;0;19;Sí;2;3;3;Sí
+1369;32;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4471;0;6;10;No;1;1;3;Sí
+1370;22;Masculino;Soltero;Ventas;Manager Ventas;3;8787;5;7;5;Sí;4;2;4;No
+1371;59;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4632;4;1;7;No;1;3;3;No
+1372;45;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5290;1;3;24;Sí;4;2;3;Sí
+1373;52;Femenino;Casado;Ventas;Manager Ventas;3;8863;3;9;16;No;2;4;3;No
+1374;47;Masculino;Divorciado;I+D;Manager I+D;3;8380;4;6;1;No;4;3;3;No
+1375;26;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5221;1;7;12;No;1;2;3;No
+1376;41;Femenino;Casado;I+D;Manager I+D;3;8663;6;0;2;No;1;2;3;No
+1377;32;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8612;9;3;7;Sí;1;3;3;No
+1378;54;Femenino;Soltero;Ventas;Representante de Ventas;1;2340;9;5;11;No;4;4;3;No
+1379;59;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2470;5;2;29;Sí;4;3;4;No
+1380;48;Femenino;Divorciado;Ventas;Representante de Ventas;1;2722;4;4;13;No;4;1;3;No
+1381;55;Femenino;Divorciado;Ventas;Manager Ventas;3;9297;0;9;2;Sí;2;1;3;Sí
+1382;36;Masculino;Casado;I+D;Director de Investigación;4;13446;2;8;7;No;3;4;3;Sí
+1383;53;Masculino;Soltero;I+D;Manager I+D;3;7403;0;2;15;Sí;3;2;3;No
+1384;42;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2644;19;4;25;Sí;1;2;3;Sí
+1385;26;Femenino;Casado;I+D;Director de Investigación;4;12229;0;7;11;No;2;2;3;No
+1386;27;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2750;0;5;2;No;4;3;3;No
+1387;59;Femenino;Casado;Ventas;Manager Ventas;3;8768;13;3;7;No;1;3;3;No
+1388;43;Masculino;Divorciado;Ventas;Manager Ventas;3;7793;17;7;4;No;2;4;3;No
+1389;39;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9299;8;2;11;No;1;1;3;No
+1390;35;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8206;0;2;29;No;2;2;3;No
+1391;31;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8608;0;3;2;Sí;2;1;3;No
+1392;34;Femenino;Soltero;I+D;Director de Investigación;4;12926;2;8;29;Sí;3;3;3;No
+1393;52;Femenino;Casado;I+D;Director de Investigación;4;13944;0;4;16;No;1;3;3;No
+1394;51;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9214;0;7;7;No;4;3;3;No
+1395;24;Masculino;Casado;I+D;Director de Investigación;4;12943;3;5;13;Sí;3;1;3;Sí
+1396;51;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7893;17;2;5;No;3;4;3;No
+1397;27;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2403;2;7;17;No;4;4;3;No
+1398;50;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2257;6;8;21;No;2;3;3;No
+1399;29;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7611;6;7;12;Sí;4;2;3;Sí
+1400;54;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2328;1;3;28;Sí;1;1;3;No
+1401;38;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5279;6;5;19;No;4;3;3;No
+1402;32;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8875;1;0;7;Sí;2;1;3;No
+1403;34;Masculino;Divorciado;I+D;Director de Investigación;4;13448;0;3;6;No;4;1;3;No
+1404;32;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8937;7;7;8;Sí;2;4;3;No
+1405;52;Masculino;Casado;I+D;Técnico de Laboratorio;1;2144;0;0;13;No;2;3;3;Sí
+1406;49;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8274;34;2;5;No;1;4;3;Sí
+1407;27;Masculino;Divorciado;I+D;Director de Investigación;4;13126;1;0;2;No;4;3;3;No
+1408;37;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4005;5;8;9;No;4;1;3;No
+1409;25;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2898;3;1;11;No;1;4;3;Sí
+1410;56;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4138;0;8;24;No;2;1;3;No
+1411;47;Femenino;Casado;I+D;Técnico de Laboratorio;1;2844;0;3;6;No;4;3;4;No
+1412;33;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7957;5;1;29;Sí;1;2;3;No
+1413;32;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2137;9;3;26;Sí;2;4;3;Sí
+1414;58;Masculino;Divorciado;I+D;Director de Investigación;4;15489;11;9;7;No;1;4;3;Sí
+1415;46;Masculino;Divorciado;I+D;Director de Investigación;4;14822;3;5;25;Sí;4;1;3;No
+1416;39;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2426;9;6;7;No;1;1;3;No
+1417;40;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4268;6;2;19;Sí;3;2;3;No
+1418;44;Femenino;Soltero;I+D;Director de Investigación;4;12261;7;2;6;No;2;4;3;No
+1419;59;Masculino;Casado;I+D;Manager I+D;3;9435;4;9;11;No;3;3;4;No
+1420;39;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2557;6;7;29;No;3;3;3;No
+1421;47;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2199;9;4;11;Sí;2;4;3;No
+1422;27;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2885;3;3;7;No;2;4;3;No
+1423;25;Masculino;Casado;Ventas;Manager Ventas;3;7580;9;6;2;No;1;4;3;Sí
+1424;50;Femenino;Soltero;I+D;Director de Investigación;4;12897;5;6;19;No;2;2;3;No
+1425;55;Femenino;Soltero;Ventas;Manager Ventas;3;7586;1;8;4;No;3;3;3;No
+1426;38;Femenino;Casado;I+D;Director de Investigación;4;14666;0;8;26;No;3;3;4;No
+1427;37;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2189;2;4;6;Sí;4;1;3;Sí
+1428;23;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8148;4;7;17;No;2;1;3;No
+1429;55;Masculino;Divorciado;I+D;Manager I+D;3;9308;10;9;25;No;3;4;4;No
+1430;29;Femenino;Divorciado;Ventas;Representante de Ventas;1;2289;0;0;5;No;4;1;3;No
+1431;34;Masculino;Casado;Ventas;Representante de Ventas;1;2414;9;8;29;Sí;4;2;3;No
+1432;29;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7909;11;7;28;No;1;3;3;No
+1433;51;Femenino;Casado;I+D;Representante Sanitario;2;4748;0;5;7;No;3;3;3;No
+1434;53;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5272;11;2;9;No;1;1;3;No
+1435;57;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4446;28;2;25;No;3;4;3;Sí
+1436;51;Masculino;Soltero;I+D;Manager I+D;3;6993;7;7;1;No;1;1;3;No
+1437;22;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4373;9;4;1;Sí;1;4;3;Sí
+1438;60;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7332;31;9;19;No;2;2;3;No
+1439;38;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2695;5;6;6;No;1;3;3;Sí
+1440;41;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;3871;2;4;18;No;2;2;4;No
+1441;45;Masculino;Casado;Ventas;Representante de Ventas;1;2380;10;7;10;No;4;3;3;Sí
+1442;43;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2602;5;9;28;No;3;2;3;No
+1443;50;Masculino;Casado;I+D;Científico Investigador;2;4261;5;9;11;No;4;1;3;No
+1444;43;Femenino;Casado;I+D;Científico Investigador;2;4692;1;3;1;Sí;3;2;3;Sí
+1445;30;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7121;8;1;1;No;4;2;3;No
+1446;58;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2949;0;2;13;Sí;3;1;3;Sí
+1447;31;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7614;15;7;5;No;1;3;3;No
+1448;57;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2932;2;6;20;No;3;3;3;Sí
+1449;58;Masculino;Divorciado;I+D;Científico Investigador;2;4338;0;1;1;No;3;1;3;No
+1450;49;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5056;3;5;20;Sí;4;2;3;No
+1451;49;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7489;0;8;3;No;4;2;3;No
+1452;42;Femenino;Soltero;I+D;Manager I+D;3;8675;6;3;18;Sí;4;2;3;No
+1453;45;Femenino;Casado;I+D;Director de Investigación;4;13486;13;8;9;No;2;4;3;No
+1454;23;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2570;10;1;14;Sí;2;3;3;No
+1455;29;Masculino;Casado;Ventas;Representante de Ventas;1;2714;0;1;27;No;3;2;4;No
+1456;48;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2640;0;8;17;No;3;3;3;Sí
+1457;43;Masculino;Soltero;Ventas;Representante de Ventas;1;2629;10;6;23;No;1;2;3;No
+1458;58;Femenino;Casado;I+D;Manager I+D;3;6983;15;6;14;No;1;1;3;No
+1459;48;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4217;3;0;29;No;3;1;3;No
+1460;50;Masculino;Casado;Ventas;Manager Ventas;3;8401;4;5;4;No;2;3;3;No
+1461;24;Masculino;Divorciado;Ventas;Manager Ventas;3;6851;2;6;5;No;3;3;3;No
+1462;34;Masculino;Casado;I+D;Técnico de Laboratorio;1;2344;13;5;26;No;1;1;3;No
+1463;31;Femenino;Casado;I+D;Representante Sanitario;2;4185;6;5;21;No;2;4;3;No
+1464;57;Masculino;Soltero;I+D;Científico Investigador;2;4218;2;1;17;No;2;1;4;No
+1465;30;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2593;2;5;22;No;1;2;4;No
+1466;48;Masculino;Casado;I+D;Científico Investigador;2;4741;13;3;29;No;3;4;3;No
+1467;55;Femenino;Divorciado;Ventas;Manager Ventas;3;9345;0;8;25;No;4;1;3;Sí
+1468;22;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7880;2;0;2;Sí;3;4;3;No
+1469;53;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5284;4;7;23;No;3;4;4;No
+1470;46;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2695;0;4;22;No;1;4;3;No
+1471;50;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;5262;0;0;5;No;2;3;3;No
+1472;28;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;9133;10;3;4;No;1;1;4;No
+1473;24;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4907;13;0;4;No;3;3;3;No
+1474;41;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2436;10;5;6;No;4;3;3;No
+1475;41;Masculino;Casado;I+D;Director de Investigación;4;13081;13;1;20;No;4;2;3;No
+1476;51;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7422;4;4;21;No;4;2;4;No
+1477;56;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5324;10;6;13;Sí;1;4;3;No
+1478;56;Masculino;Casado;I+D;Científico Investigador;2;5334;2;1;22;No;2;4;3;No
+1479;60;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2759;6;5;5;No;1;2;3;No
+1480;48;Femenino;Soltero;I+D;Representante Sanitario;2;5216;26;5;23;No;4;2;3;No
+1481;47;Masculino;Soltero;I+D;Científico Investigador;2;5272;1;4;25;No;3;1;3;No
+1482;35;Masculino;Divorciado;I+D;Director de Investigación;4;14406;2;4;26;Sí;2;4;3;No
+1483;38;Femenino;Casado;I+D;Representante Sanitario;2;4815;3;2;23;No;1;4;4;No
+1484;39;Masculino;Divorciado;I+D;Representante Sanitario;2;4484;0;9;7;No;1;2;3;No
+1485;50;Femenino;Soltero;I+D;Científico Investigador;2;4484;0;9;20;Sí;2;1;4;No
+1486;41;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2158;10;1;1;No;2;2;3;No
+1487;48;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4508;22;6;14;Sí;3;2;3;No
+1488;39;Masculino;Soltero;Ventas;Representante de Ventas;1;2714;3;0;24;Sí;2;3;3;No
+1489;25;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2494;0;5;4;No;3;4;3;Sí
+1490;22;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9242;0;5;17;No;4;1;3;No
+1491;22;Femenino;Soltero;I+D;Manager I+D;3;7731;13;2;21;No;4;3;3;No
+1492;47;Femenino;Soltero;I+D;Representante Sanitario;2;4033;3;1;14;No;1;4;3;Sí
+1493;41;Masculino;Divorciado;Ventas;Manager Ventas;3;9072;2;1;16;No;4;2;3;No
+1494;44;Masculino;Divorciado;Ventas;Manager Ventas;3;8687;3;8;14;No;4;1;4;No
+1495;31;Masculino;Casado;I+D;Representante Sanitario;2;4205;2;4;16;Sí;3;4;3;No
+1496;32;Masculino;Casado;I+D;Manager I+D;3;8302;4;6;24;No;1;2;3;No
+1497;26;Masculino;Casado;I+D;Representante Sanitario;2;4457;11;4;20;No;2;3;3;No
+1498;22;Masculino;Divorciado;Ventas;Manager Ventas;3;9428;5;6;29;No;1;1;3;No
+1499;38;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;8500;7;3;28;Sí;4;4;3;No
+1500;43;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2263;2;7;8;No;2;3;3;No
+1501;55;Masculino;Casado;I+D;Director de Investigación;4;14360;8;9;24;No;1;2;3;No
+1502;50;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2879;6;9;3;Sí;1;2;4;No
+1503;25;Masculino;Casado;I+D;Manager I+D;3;8680;0;6;25;Sí;1;4;3;No
+1504;26;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2862;5;9;19;Sí;1;2;3;Sí
+1505;32;Masculino;Soltero;I+D;Científico Investigador;2;4219;1;4;1;No;3;1;3;No
+1506;42;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;5224;9;5;2;No;1;4;3;Sí
+1507;56;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8915;3;4;15;No;4;3;3;No
+1508;33;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2762;31;6;22;No;4;4;3;No
+1509;47;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7770;0;1;28;No;3;4;4;No
+1510;40;Femenino;Soltero;I+D;Representante Sanitario;2;5223;9;4;10;No;2;3;3;Sí
+1511;28;Masculino;Soltero;I+D;Científico Investigador;2;4829;6;9;18;No;2;2;3;Sí
+1512;28;Masculino;Divorciado;I+D;Manager I+D;3;9185;8;2;22;Sí;4;3;4;No
+1513;47;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7810;2;8;14;No;4;1;3;No
+1514;26;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7207;4;5;17;No;3;2;3;No
+1515;42;Masculino;Soltero;Ventas;Representante de Ventas;1;2415;9;9;27;No;2;4;3;No
+1516;35;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4542;1;2;13;Sí;2;2;3;Sí
+1517;25;Masculino;Casado;I+D;Científico Investigador;2;4665;1;6;1;No;1;2;3;No
+1518;44;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2571;4;3;5;No;1;1;3;No
+1519;41;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8328;4;2;26;No;1;2;3;No
+1520;36;Masculino;Casado;Ventas;Manager Ventas;3;9156;1;7;13;No;3;2;3;Sí
+1521;50;Masculino;Casado;I+D;Técnico de Laboratorio;1;2273;2;3;27;No;4;2;4;No
+1522;29;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2401;1;0;25;Sí;3;4;3;No
+1523;40;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2902;8;5;14;Sí;2;2;3;Sí
+1524;60;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8369;6;9;24;Sí;4;3;3;No
+1525;49;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8433;10;0;3;No;1;2;3;No
+1526;48;Masculino;Casado;I+D;Representante Sanitario;2;4577;22;4;15;Sí;3;1;3;No
+1527;25;Femenino;Casado;I+D;Técnico de Laboratorio;1;2605;3;6;19;Sí;3;2;3;No
+1528;36;Masculino;Divorciado;Ventas;Representante de Ventas;1;2298;0;5;17;Sí;1;2;3;Sí
+1529;56;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4686;0;1;3;No;3;4;3;No
+1530;58;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2997;2;3;16;No;1;3;3;No
+1531;22;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8384;16;1;14;No;2;2;3;No
+1532;24;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2163;4;0;12;Sí;4;3;3;No
+1533;45;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9030;1;2;28;No;2;1;3;No
+1534;48;Femenino;Soltero;I+D;Manager I+D;3;7910;3;2;12;No;2;4;3;No
+1535;57;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7230;5;6;29;Sí;1;3;3;No
+1536;55;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2879;6;0;11;No;3;4;3;No
+1537;50;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7354;1;8;17;No;2;2;3;Sí
+1538;45;Femenino;Soltero;Ventas;Manager Ventas;3;9378;22;5;8;Sí;2;1;4;No
+1539;45;Masculino;Soltero;I+D;Científico Investigador;2;4520;4;3;17;Sí;2;4;4;Sí
+1540;25;Masculino;Soltero;Ventas;Representante de Ventas;1;2774;0;2;21;No;3;2;4;Sí
+1541;24;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2603;13;2;25;Sí;3;3;3;No
+1542;55;Masculino;Casado;I+D;Científico Investigador;2;4229;0;1;23;No;1;1;3;No
+1543;44;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4881;14;1;20;No;2;1;3;No
+1544;44;Masculino;Casado;I+D;Representante Sanitario;2;5333;34;9;11;No;4;3;4;No
+1545;26;Masculino;Divorciado;I+D;Manager I+D;3;8954;7;4;25;No;3;3;3;No
+1546;52;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2653;8;8;25;No;1;1;3;No
+1547;27;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5385;2;1;2;No;2;4;3;No
+1548;58;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2357;17;1;10;Sí;4;1;3;No
+1549;31;Masculino;Casado;I+D;Manager I+D;3;6974;4;5;10;No;3;3;3;Sí
+1550;28;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;6889;7;9;11;Sí;4;4;3;No
+1551;60;Masculino;Casado;I+D;Manager I+D;3;8789;15;1;28;No;3;2;3;No
+1552;59;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2851;22;3;6;No;1;1;3;Sí
+1553;42;Masculino;Casado;I+D;Manager I+D;3;8578;10;5;4;Sí;4;3;3;No
+1554;41;Masculino;Casado;I+D;Representante Sanitario;2;5250;2;4;24;Sí;2;2;3;Sí
+1555;24;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;8754;20;0;12;No;2;1;4;Sí
+1556;43;Femenino;Casado;I+D;Científico Investigador;2;4409;5;5;11;No;3;1;3;No
+1557;25;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4110;16;0;23;No;2;4;3;No
+1558;49;Femenino;Casado;Ventas;Manager Ventas;3;9389;6;2;23;Sí;4;3;3;No
+1559;33;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7090;2;9;27;Sí;1;2;3;No
+1560;59;Femenino;Divorciado;I+D;Científico Investigador;2;4680;2;4;26;No;3;1;3;No
+1561;57;Masculino;Soltero;I+D;Manager I+D;3;7679;4;9;25;No;4;4;3;No
+1562;26;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4252;9;4;13;No;3;2;3;No
+1563;34;Femenino;Casado;Ventas;Manager Ventas;3;8608;2;9;5;No;1;2;3;Sí
+1564;44;Femenino;Soltero;Ventas;Representante de Ventas;1;2327;5;5;6;No;3;1;3;No
+1565;51;Masculino;Casado;I+D;Director de Investigación;4;16390;2;9;1;No;2;2;3;No
+1566;58;Masculino;Casado;I+D;Director de Investigación;4;13889;10;7;6;No;2;1;3;No
+1567;46;Masculino;Casado;I+D;Director de Investigación;4;15219;3;4;18;Sí;3;4;3;No
+1568;48;Masculino;Casado;I+D;Manager I+D;3;8837;0;0;22;No;1;4;3;No
+1569;35;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8712;1;4;9;No;1;2;3;Sí
+1570;57;Masculino;Divorciado;I+D;Representante Sanitario;2;5247;0;2;24;Sí;2;1;3;No
+1571;60;Masculino;Casado;I+D;Representante Sanitario;2;4189;4;3;25;Sí;1;3;3;No
+1572;37;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2200;0;7;29;No;3;4;3;No
+1573;43;Masculino;Divorciado;I+D;Manager I+D;3;6955;0;6;15;No;4;1;3;No
+1574;42;Masculino;Soltero;I+D;Director de Investigación;4;16201;16;4;26;Sí;3;1;3;Sí
+1575;42;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2976;12;1;8;No;2;1;3;No
+1576;29;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7647;3;5;19;No;2;2;3;No
+1577;37;Masculino;Soltero;Ventas;Representante de Ventas;1;2731;25;5;24;No;2;3;4;No
+1578;52;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2132;0;9;16;No;1;2;3;No
+1579;31;Femenino;Casado;I+D;Director de Investigación;4;12824;5;9;6;No;3;4;3;No
+1580;53;Femenino;Casado;Ventas;Manager Ventas;3;8729;5;5;29;No;4;2;3;No
+1581;55;Femenino;Soltero;I+D;Manager I+D;3;6984;3;8;6;No;3;1;3;No
+1582;30;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2534;3;7;22;No;4;2;3;No
+1583;38;Femenino;Casado;I+D;Técnico de Laboratorio;1;2704;3;7;3;Sí;3;1;3;Sí
+1584;32;Femenino;Divorciado;I+D;Representante Sanitario;2;5031;3;0;10;No;2;3;3;No
+1585;53;Masculino;Divorciado;I+D;Manager I+D;3;8070;7;4;1;No;4;2;3;No
+1586;31;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4817;0;6;28;Sí;3;2;3;Sí
+1587;43;Masculino;Divorciado;Ventas;Representante de Ventas;1;2597;1;5;14;No;1;2;3;Sí
+1588;38;Masculino;Casado;Ventas;Manager Ventas;3;6946;1;4;4;Sí;1;1;3;Sí
+1589;25;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4994;1;7;26;Sí;3;1;3;Sí
+1590;46;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4096;4;2;12;No;2;2;3;No
+1591;42;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;3875;0;5;6;No;4;2;3;No
+1592;58;Masculino;Casado;I+D;Representante Sanitario;2;4535;12;4;11;Sí;3;3;3;No
+1593;59;Masculino;Casado;Ventas;Manager Ventas;3;9223;2;7;12;No;1;3;4;No
+1594;22;Femenino;Divorciado;I+D;Representante Sanitario;2;4062;1;3;10;No;4;4;3;No
+1595;46;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2136;6;7;18;Sí;1;3;3;No
+1596;57;Masculino;Soltero;I+D;Director de Investigación;4;12438;0;9;7;Sí;1;3;3;Sí
+1597;38;Masculino;Divorciado;I+D;Manager I+D;3;7818;5;1;7;Sí;3;3;3;No
+1598;45;Femenino;Soltero;Ventas;Manager Ventas;3;8424;7;8;11;No;1;1;3;No
+1599;23;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4128;1;8;4;No;4;3;3;No
+1600;36;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5088;0;9;20;No;2;3;3;No
+1601;53;Masculino;Soltero;Ventas;Manager Ventas;3;8909;2;9;1;No;3;2;4;Sí
+1602;60;Masculino;Casado;Ventas;Representante de Ventas;1;2733;0;5;13;No;4;1;3;No
+1603;27;Masculino;Casado;Ventas;Representante de Ventas;1;2551;0;3;18;No;3;4;3;No
+1604;22;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4400;1;3;9;No;1;4;4;Sí
+1605;44;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4416;2;5;26;No;1;3;3;No
+1606;60;Femenino;Casado;I+D;Representante Sanitario;2;4617;4;4;24;No;4;4;3;No
+1607;38;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;3946;6;5;24;No;4;4;3;No
+1608;55;Masculino;Soltero;I+D;Manager I+D;3;8710;5;6;9;Sí;2;4;4;No
+1609;50;Femenino;Divorciado;I+D;Representante Sanitario;2;4378;0;6;23;No;4;3;3;No
+1610;30;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2321;1;8;29;Sí;4;4;3;No
+1611;34;Femenino;Soltero;Ventas;Representante de Ventas;1;2368;12;7;9;Sí;3;3;3;No
+1612;27;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2282;4;5;10;No;1;2;3;No
+1613;27;Masculino;Divorciado;I+D;Científico Investigador;2;5244;12;5;28;No;4;2;3;No
+1614;41;Masculino;Casado;Ventas;Representante de Ventas;1;2272;2;4;2;No;2;4;3;No
+1615;24;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2897;5;0;6;Sí;4;2;3;No
+1616;38;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8402;4;8;15;No;1;3;4;Sí
+1617;33;Femenino;Casado;Ventas;Representante de Ventas;1;2884;2;8;3;Sí;4;2;3;Sí
+1618;22;Masculino;Casado;Ventas;Manager Ventas;3;8127;3;8;11;Sí;3;4;4;No
+1619;38;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2936;4;7;6;Sí;1;3;3;No
+1620;24;Femenino;Casado;I+D;Representante Sanitario;2;4158;1;9;3;No;4;1;3;No
+1621;47;Masculino;Soltero;Ventas;Representante de Ventas;1;2610;2;2;24;Sí;3;3;3;Sí
+1622;36;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4023;9;0;11;Sí;1;2;3;No
+1623;57;Masculino;Casado;I+D;Director de Investigación;4;14091;14;7;15;No;4;1;4;Sí
+1624;53;Femenino;Casado;I+D;Científico Investigador;2;4722;2;6;13;No;3;3;3;No
+1625;53;Masculino;Casado;I+D;Manager I+D;3;8495;2;4;20;No;2;1;3;No
+1626;25;Masculino;Casado;I+D;Manager I+D;3;7823;1;9;28;No;3;1;3;No
+1627;39;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2191;6;6;10;Sí;2;1;3;Sí
+1628;40;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2698;2;9;6;No;4;3;3;Sí
+1629;56;Femenino;Divorciado;Ventas;Representante de Ventas;1;2552;26;3;15;Sí;3;2;3;No
+1630;35;Masculino;Soltero;Ventas;Representante de Ventas;1;2244;2;8;25;Sí;2;3;3;Sí
+1631;54;Masculino;Casado;I+D;Manager I+D;3;9420;3;9;18;No;1;2;3;No
+1632;35;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2961;5;1;18;No;3;3;3;No
+1633;55;Femenino;Divorciado;I+D;Científico Investigador;2;5174;9;8;7;No;4;3;3;No
+1634;25;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2863;3;8;15;Sí;1;3;3;Sí
+1635;45;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;3980;3;4;18;No;2;2;3;No
+1636;50;Masculino;Casado;I+D;Científico Investigador;2;5389;32;0;18;No;3;3;3;No
+1637;40;Masculino;Divorciado;I+D;Manager I+D;3;7921;0;6;20;No;3;1;3;No
+1638;27;Masculino;Soltero;Ventas;Manager Ventas;3;7256;13;9;9;Sí;4;3;3;Sí
+1639;54;Femenino;Divorciado;Ventas;Manager Ventas;3;9073;0;9;24;Sí;1;1;3;Sí
+1640;40;Femenino;Casado;I+D;Representante Sanitario;2;4180;9;3;2;No;3;4;3;No
+1641;22;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4653;5;8;8;No;3;4;3;No
+1642;26;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2237;2;5;20;No;1;2;3;No
+1643;48;Femenino;Casado;Ventas;Manager Ventas;3;8129;12;2;2;No;3;2;3;No
+1644;37;Masculino;Soltero;I+D;Director de Investigación;4;14634;0;5;11;No;1;4;3;No
+1645;27;Masculino;Soltero;Ventas;Representante de Ventas;1;2515;1;9;26;No;1;3;3;Sí
+1646;34;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;6994;5;5;7;No;1;3;3;No
+1647;56;Masculino;Casado;I+D;Representante Sanitario;2;4588;2;4;6;No;4;3;3;Sí
+1648;40;Masculino;Casado;I+D;Técnico de Laboratorio;1;2535;5;1;10;No;1;4;3;Sí
+1649;33;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2353;0;9;5;No;1;1;3;No
+1650;37;Masculino;Soltero;I+D;Director de Investigación;4;16415;0;9;11;No;2;2;3;Sí
+1651;31;Femenino;Casado;Ventas;Representante de Ventas;1;2490;0;1;1;No;2;1;3;No
+1652;46;Masculino;Casado;I+D;Director de Investigación;4;16134;1;6;2;No;4;4;3;No
+1653;41;Femenino;Casado;I+D;Técnico de Laboratorio;1;2220;3;1;24;No;1;1;3;No
+1654;52;Masculino;Divorciado;I+D;Manager I+D;3;7692;8;5;1;No;2;3;3;No
+1655;25;Femenino;Casado;I+D;Manager I+D;3;7293;14;4;19;Sí;2;3;3;No
+1656;44;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4468;10;3;2;No;3;1;3;No
+1657;23;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4000;1;6;21;Sí;1;4;4;No
+1658;43;Masculino;Casado;I+D;Manager I+D;3;8034;3;7;20;No;2;1;3;No
+1659;58;Femenino;Casado;I+D;Científico Investigador;2;4382;1;3;29;No;4;3;3;No
+1660;29;Masculino;Divorciado;I+D;Manager I+D;3;7425;1;0;23;No;3;3;3;No
+1661;28;Masculino;Divorciado;I+D;Director de Investigación;4;15046;4;0;21;No;3;4;3;No
+1662;35;Femenino;Casado;Recursos Humanos;Manager RRHH;3;9462;0;0;24;Sí;1;1;3;No
+1663;24;Masculino;Divorciado;I+D;Representante Sanitario;2;4151;1;0;4;No;1;3;3;No
+1664;37;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4946;16;4;12;No;3;3;3;No
+1665;40;Femenino;Divorciado;Ventas;Representante de Ventas;1;2774;3;3;22;Sí;4;1;3;Sí
+1666;39;Masculino;Soltero;Ventas;Manager Ventas;3;8194;3;8;20;No;1;1;3;Sí
+1667;37;Masculino;Soltero;Ventas;Representante de Ventas;1;2910;0;2;18;No;1;2;3;Sí
+1668;29;Femenino;Soltero;Ventas;Representante de Ventas;1;2970;1;6;1;No;3;4;4;Sí
+1669;54;Masculino;Divorciado;Ventas;Representante de Ventas;1;2441;12;7;1;No;3;4;3;No
+1670;33;Femenino;Divorciado;Ventas;Representante de Ventas;1;2694;1;5;24;No;1;1;3;Sí
+1671;32;Masculino;Divorciado;Ventas;Manager Ventas;3;8654;3;9;14;No;2;4;3;No
+1672;26;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2478;0;0;4;No;1;3;3;Sí
+1673;48;Masculino;Casado;Ventas;Manager Ventas;3;7687;3;7;5;No;2;1;4;No
+1674;33;Femenino;Divorciado;I+D;Científico Investigador;2;5295;0;9;11;Sí;3;1;3;No
+1675;38;Masculino;Divorciado;I+D;Representante Sanitario;2;5069;10;2;24;Sí;2;1;3;No
+1676;27;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7120;10;7;28;Sí;4;2;3;No
+1677;54;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4013;9;3;23;Sí;3;4;3;No
+1678;26;Masculino;Casado;I+D;Manager I+D;3;9383;1;7;13;Sí;1;2;3;No
+1679;49;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;7027;10;0;16;Sí;1;3;3;No
+1680;35;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;8727;4;2;24;No;3;4;3;No
+1681;26;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7434;2;5;13;No;3;2;3;No
+1682;54;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;3880;5;8;24;No;4;1;3;No
+1683;40;Masculino;Divorciado;Ventas;Manager Ventas;3;6966;0;1;22;No;3;2;4;No
+1684;43;Masculino;Casado;I+D;Manager I+D;3;7845;0;0;26;Sí;1;1;3;No
+1685;26;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7017;8;9;2;No;4;2;3;No
+1686;23;Femenino;Soltero;I+D;Representante Sanitario;2;4764;1;2;16;No;1;2;3;No
+1687;51;Masculino;Casado;I+D;Director de Investigación;4;15071;5;3;6;No;2;2;3;No
+1688;60;Femenino;Casado;Ventas;Representante de Ventas;1;2451;2;4;14;No;3;1;3;Sí
+1689;25;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2775;11;2;1;No;2;2;3;No
+1690;54;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4596;18;9;17;No;1;4;3;No
+1691;34;Masculino;Soltero;I+D;Científico Investigador;2;4502;12;1;11;No;2;4;4;No
+1692;41;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2481;1;1;19;No;2;4;3;No
+1693;28;Masculino;Casado;I+D;Manager I+D;3;8007;1;6;3;No;1;1;3;No
+1694;36;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5349;3;8;11;No;1;1;4;No
+1695;44;Masculino;Casado;Ventas;Manager Ventas;3;8707;0;9;29;Sí;3;4;4;No
+1696;35;Femenino;Soltero;I+D;Manager I+D;3;7682;0;1;5;No;2;4;3;Sí
+1697;44;Masculino;Casado;Ventas;Manager Ventas;3;8854;4;6;17;No;4;4;3;No
+1698;40;Femenino;Soltero;I+D;Representante Sanitario;2;4345;4;6;26;Sí;4;3;3;Sí
+1699;50;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4023;31;6;22;No;1;4;4;No
+1700;41;Femenino;Casado;I+D;Manager I+D;3;8131;1;2;7;No;1;2;4;No
+1701;50;Masculino;Casado;I+D;Director de Investigación;4;15580;1;6;10;No;2;3;3;No
+1702;45;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4419;0;0;28;Sí;1;3;3;Sí
+1703;39;Masculino;Soltero;I+D;Científico Investigador;2;5193;14;9;29;No;4;1;3;No
+1704;31;Masculino;Divorciado;Ventas;Representante de Ventas;1;2463;9;0;11;No;3;2;3;No
+1705;29;Masculino;Casado;Ventas;Manager Ventas;3;7779;10;4;3;Sí;3;1;3;No
+1706;47;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2998;13;1;20;No;2;1;4;No
+1707;50;Femenino;Soltero;I+D;Manager I+D;3;8150;4;8;10;Sí;3;2;3;No
+1708;31;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2829;3;6;27;No;1;1;3;No
+1709;38;Masculino;Soltero;Ventas;Manager Ventas;3;9053;2;3;10;No;1;2;3;No
+1710;23;Masculino;Soltero;I+D;Científico Investigador;2;5284;5;3;14;Sí;1;2;3;No
+1711;27;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7037;3;1;12;No;1;1;3;No
+1712;26;Masculino;Casado;I+D;Director de Investigación;4;13228;3;4;15;Sí;2;4;3;Sí
+1713;49;Femenino;Casado;I+D;Científico Investigador;2;5034;16;3;10;Sí;3;1;3;No
+1714;26;Masculino;Casado;I+D;Manager I+D;3;8375;24;0;10;No;4;3;3;No
+1715;39;Femenino;Soltero;I+D;Director de Investigación;4;14642;9;7;26;Sí;3;1;3;No
+1716;47;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7265;8;2;19;No;1;2;3;No
+1717;41;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7587;6;5;1;Sí;4;3;3;No
+1718;48;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2581;1;3;24;No;2;2;3;No
+1719;33;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4261;0;8;29;No;1;4;3;No
+1720;28;Masculino;Divorciado;I+D;Representante Sanitario;2;4156;7;6;26;No;1;4;3;No
+1721;24;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2201;7;8;10;No;4;3;3;No
+1722;31;Femenino;Soltero;Ventas;Representante de Ventas;1;2261;0;9;2;No;2;4;3;No
+1723;55;Masculino;Casado;Ventas;Representante de Ventas;1;2797;15;2;17;Sí;4;4;4;No
+1724;46;Masculino;Soltero;I+D;Director de Investigación;4;15422;0;0;24;Sí;2;1;3;No
+1725;56;Masculino;Casado;I+D;Científico Investigador;2;3897;2;4;7;No;1;1;3;Sí
+1726;37;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2302;6;2;7;No;3;4;3;No
+1727;23;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4707;1;5;20;Sí;1;4;3;No
+1728;45;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2407;0;7;27;No;3;1;3;No
+1729;31;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;5121;2;3;9;No;3;4;4;No
+1730;59;Femenino;Casado;Ventas;Manager Ventas;3;8997;8;4;22;No;2;4;3;No
+1731;43;Femenino;Casado;Ventas;Representante de Ventas;1;2905;3;4;2;No;4;2;3;No
+1732;47;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2617;6;3;14;No;2;4;3;No
+1733;60;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2433;5;3;17;Sí;1;3;4;No
+1734;48;Femenino;Soltero;I+D;Representante Sanitario;2;4779;0;3;1;No;4;2;3;No
+1735;50;Masculino;Divorciado;I+D;Director de Investigación;4;12336;26;3;9;No;3;3;3;No
+1736;59;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2133;0;3;20;Sí;3;4;3;No
+1737;41;Masculino;Soltero;I+D;Director de Investigación;4;11983;20;4;21;No;1;1;3;No
+1738;48;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7941;4;1;19;No;4;2;4;No
+1739;41;Femenino;Casado;I+D;Científico Investigador;2;4184;19;1;4;No;1;1;3;No
+1740;40;Masculino;Casado;I+D;Director de Investigación;4;12670;0;8;28;No;1;2;3;No
+1741;41;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2663;4;1;8;No;2;1;4;No
+1742;56;Masculino;Soltero;I+D;Director de Investigación;4;16775;1;5;13;No;1;2;4;No
+1743;23;Masculino;Divorciado;I+D;Manager I+D;3;7297;0;1;4;No;4;2;3;No
+1744;51;Femenino;Casado;I+D;Técnico de Laboratorio;1;2603;5;4;9;No;1;3;4;Sí
+1745;55;Femenino;Casado;Ventas;Representante de Ventas;1;2229;1;3;9;No;4;1;3;No
+1746;43;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2942;5;6;22;Sí;3;3;3;No
+1747;24;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2380;0;6;18;No;1;3;4;No
+1748;27;Femenino;Divorciado;I+D;Representante Sanitario;2;5208;2;5;12;No;4;1;3;No
+1749;36;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2372;9;9;10;Sí;3;2;3;Sí
+1750;48;Femenino;Soltero;I+D;Científico Investigador;2;5094;3;4;11;No;4;3;3;No
+1751;31;Masculino;Divorciado;Ventas;Representante de Ventas;1;2308;5;0;7;No;3;1;3;No
+1752;30;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2381;6;2;9;No;2;2;3;No
+1753;54;Masculino;Casado;I+D;Manager I+D;3;7338;11;8;6;Sí;1;3;3;No
+1754;53;Masculino;Divorciado;I+D;Manager I+D;3;7539;2;0;19;No;1;3;3;No
+1755;27;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5139;6;4;16;No;3;3;3;No
+1756;57;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2684;19;1;15;No;2;2;3;No
+1757;23;Masculino;Casado;I+D;Manager I+D;3;7936;7;3;7;No;4;3;4;No
+1758;50;Masculino;Casado;I+D;Científico Investigador;2;5355;4;0;16;Sí;2;2;3;No
+1759;25;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8101;5;2;5;No;4;4;3;No
+1760;22;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2973;8;9;16;No;4;3;3;No
+1761;40;Femenino;Casado;Ventas;Representante de Ventas;1;2297;5;6;1;Sí;1;4;3;Sí
+1762;47;Masculino;Divorciado;I+D;Manager I+D;3;9332;0;9;19;No;3;1;4;Sí
+1763;46;Femenino;Casado;Ventas;Representante de Ventas;1;2137;1;2;5;No;1;3;3;No
+1764;31;Femenino;Casado;I+D;Manager I+D;3;8326;9;3;7;No;1;1;3;No
+1765;36;Femenino;Divorciado;Ventas;Manager Ventas;3;7984;1;1;19;Sí;1;1;3;Sí
+1766;43;Masculino;Casado;I+D;Representante Sanitario;2;4652;7;2;22;Sí;4;1;3;No
+1767;42;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2609;2;8;5;Sí;1;4;3;No
+1768;43;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7889;4;2;29;No;4;2;3;No
+1769;57;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2998;0;4;17;No;3;4;3;Sí
+1770;55;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;9534;1;1;26;No;4;4;3;No
+1771;51;Masculino;Casado;Ventas;Representante de Ventas;1;2966;18;3;22;Sí;4;1;3;No
+1772;46;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2981;13;6;8;No;2;3;3;No
+1773;49;Masculino;Casado;Ventas;Representante de Ventas;1;2818;6;6;29;No;1;2;3;No
+1774;22;Masculino;Divorciado;I+D;Científico Investigador;2;5382;3;2;29;No;1;1;3;No
+1775;25;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2905;6;4;1;No;1;2;3;Sí
+1776;28;Masculino;Soltero;Ventas;Representante de Ventas;1;2488;5;0;2;No;1;4;3;No
+1777;30;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;5061;5;9;15;Sí;2;2;3;No
+1778;57;Femenino;Soltero;I+D;Director de Investigación;4;16369;0;9;20;No;2;2;3;No
+1779;40;Masculino;Casado;I+D;Manager I+D;3;8795;6;9;28;No;2;3;3;No
+1780;22;Femenino;Divorciado;I+D;Representante Sanitario;2;4490;8;0;18;No;2;1;3;No
+1781;31;Masculino;Divorciado;I+D;Manager I+D;3;6984;30;4;11;No;1;2;3;No
+1782;57;Masculino;Casado;I+D;Técnico de Laboratorio;1;2833;0;9;25;No;4;2;3;No
+1783;30;Masculino;Casado;Ventas;Representante de Ventas;1;2958;7;8;10;No;3;4;3;No
+1784;53;Femenino;Casado;I+D;Representante Sanitario;2;4395;5;0;24;No;2;4;3;No
+1785;53;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4064;3;0;24;Sí;4;2;3;No
+1786;27;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2410;0;3;4;No;2;1;3;No
+1787;59;Femenino;Divorciado;I+D;Manager I+D;3;8431;3;3;5;No;1;2;4;No
+1788;38;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2402;2;1;4;No;1;2;3;No
+1789;31;Masculino;Casado;I+D;Científico Investigador;2;4786;2;8;13;Sí;4;3;3;No
+1790;48;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2970;7;8;25;No;4;1;3;No
+1791;56;Masculino;Soltero;Ventas;Manager Ventas;3;8678;7;1;13;Sí;4;3;3;No
+1792;42;Femenino;Casado;I+D;Técnico de Laboratorio;1;2442;5;8;18;Sí;1;1;3;No
+1793;46;Femenino;Casado;I+D;Representante Sanitario;2;5298;16;5;29;Sí;1;1;4;No
+1794;49;Femenino;Divorciado;I+D;Manager I+D;3;8383;2;7;27;Sí;3;1;3;No
+1795;36;Femenino;Divorciado;Ventas;Manager Ventas;3;7159;1;9;24;No;4;3;3;No
+1796;25;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8197;6;3;2;Sí;3;3;3;No
+1797;50;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2696;1;1;16;Sí;2;3;4;No
+1798;30;Masculino;Soltero;I+D;Director de Investigación;4;16007;2;1;1;Sí;3;4;3;No
+1799;48;Masculino;Casado;I+D;Técnico de Laboratorio;1;2944;1;8;26;No;2;3;3;No
+1800;47;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7688;0;0;19;No;2;4;3;No
+1801;40;Masculino;Soltero;I+D;Manager I+D;3;7235;10;6;9;No;3;4;4;No
+1802;49;Femenino;Casado;Ventas;Representante de Ventas;1;2189;1;2;28;No;4;4;3;No
+1803;38;Masculino;Casado;I+D;Científico Investigador;2;4987;3;2;3;Sí;2;2;3;Sí
+1804;41;Masculino;Casado;I+D;Director de Investigación;4;15796;0;1;25;Sí;4;2;3;No
+1805;60;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2483;7;9;7;No;1;2;3;No
+1806;44;Masculino;Soltero;I+D;Director de Investigación;4;13840;2;5;29;Sí;2;4;3;No
+1807;53;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9471;8;9;10;No;1;4;3;No
+1808;54;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2927;3;1;1;No;3;1;3;Sí
+1809;26;Masculino;Soltero;I+D;Representante Sanitario;2;4192;1;9;10;No;4;4;3;Sí
+1810;55;Femenino;Casado;Ventas;Manager Ventas;3;8986;4;3;21;No;3;2;3;No
+1811;32;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8543;0;9;9;Sí;2;4;3;No
+1812;24;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2259;3;8;28;No;1;4;3;Sí
+1813;54;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4386;2;8;15;No;2;1;3;No
+1814;32;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2280;14;5;15;No;3;4;3;No
+1815;37;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2383;0;3;3;No;4;3;3;No
+1816;39;Femenino;Casado;I+D;Científico Investigador;2;4794;7;6;25;Sí;4;1;3;No
+1817;51;Femenino;Divorciado;I+D;Director de Investigación;4;13738;1;0;5;No;2;4;4;No
+1818;31;Femenino;Divorciado;I+D;Manager I+D;3;7903;2;3;9;No;2;4;3;No
+1819;39;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4674;3;4;26;Sí;1;1;3;No
+1820;59;Femenino;Soltero;I+D;Director de Investigación;4;12327;14;7;22;No;3;4;3;No
+1821;40;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2771;1;1;9;Sí;2;2;3;Sí
+1822;57;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4457;0;4;23;No;1;3;3;No
+1823;34;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2545;2;5;7;No;2;3;3;Sí
+1824;24;Femenino;Soltero;I+D;Director de Investigación;4;16674;0;4;24;Sí;4;2;3;No
+1825;31;Masculino;Divorciado;I+D;Manager I+D;3;7764;0;8;23;Sí;1;4;3;No
+1826;59;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2692;5;9;12;No;1;4;3;No
+1827;22;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2468;0;0;25;No;2;3;3;No
+1828;48;Masculino;Casado;I+D;Científico Investigador;2;5233;0;2;27;Sí;3;4;3;No
+1829;29;Masculino;Divorciado;I+D;Científico Investigador;2;5158;7;1;9;No;4;3;3;No
+1830;38;Masculino;Casado;I+D;Científico Investigador;2;4205;2;2;6;No;3;3;4;No
+1831;30;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4914;0;9;23;No;1;2;3;Sí
+1832;27;Femenino;Casado;I+D;Director de Investigación;4;12219;1;8;2;No;3;3;3;No
+1833;46;Masculino;Divorciado;Ventas;Representante de Ventas;1;2967;6;8;9;No;1;4;3;No
+1834;60;Femenino;Casado;Ventas;Representante de Ventas;1;2430;1;9;28;Sí;3;4;3;No
+1835;49;Masculino;Divorciado;I+D;Representante Sanitario;2;5135;4;1;29;No;2;1;3;No
+1836;54;Masculino;Casado;I+D;Científico Investigador;2;4326;0;2;17;Sí;3;4;3;Sí
+1837;58;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2678;5;3;1;No;1;1;3;No
+1838;30;Femenino;Casado;I+D;Científico Investigador;2;5374;2;8;19;No;4;3;3;No
+1839;39;Masculino;Soltero;I+D;Científico Investigador;2;5205;5;2;28;No;4;4;4;No
+1840;42;Masculino;Casado;I+D;Técnico de Laboratorio;1;2265;9;6;6;No;4;2;3;No
+1841;23;Masculino;Soltero;Ventas;Representante de Ventas;1;2604;5;2;5;No;1;2;4;Sí
+1842;59;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2429;2;6;2;No;3;2;3;Sí
+1843;57;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4509;1;6;9;Sí;4;3;3;No
+1844;58;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7738;2;8;29;No;4;3;3;No
+1845;36;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4354;1;1;26;No;4;1;3;No
+1846;49;Femenino;Divorciado;I+D;Director de Investigación;4;14558;1;5;14;Sí;2;2;4;No
+1847;39;Masculino;Divorciado;Ventas;Representante de Ventas;1;2292;9;8;4;Sí;1;1;3;No
+1848;55;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8304;2;1;4;No;1;1;3;No
+1849;43;Masculino;Soltero;I+D;Científico Investigador;2;4264;3;1;21;No;1;4;4;No
+1850;32;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2377;5;4;15;Sí;1;4;3;Sí
+1851;34;Masculino;Divorciado;Ventas;Representante de Ventas;1;2771;5;9;8;Sí;1;2;3;No
+1852;25;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2150;0;9;26;No;2;3;3;Sí
+1853;43;Femenino;Casado;Ventas;Manager Ventas;3;7866;10;9;4;No;3;4;3;No
+1854;28;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2481;1;7;16;Sí;2;3;3;No
+1855;45;Masculino;Soltero;Ventas;Manager Ventas;3;8158;7;8;21;Sí;4;1;3;No
+1856;25;Masculino;Casado;Ventas;Representante de Ventas;1;2710;8;1;28;Sí;2;1;3;No
+1857;49;Femenino;Soltero;Ventas;Manager Ventas;3;7835;7;4;4;No;1;1;3;Sí
+1858;36;Masculino;Soltero;I+D;Manager I+D;3;7396;5;6;16;No;2;1;3;No
+1859;22;Masculino;Casado;I+D;Representante Sanitario;2;5218;0;5;22;No;1;2;4;Sí
+1860;24;Femenino;Casado;Ventas;Representante de Ventas;1;2983;2;5;12;No;2;1;3;No
+1861;35;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2142;5;6;16;No;1;4;3;No
+1862;59;Masculino;Divorciado;I+D;Representante Sanitario;2;4685;2;2;19;No;4;1;3;No
+1863;22;Masculino;Divorciado;I+D;Científico Investigador;2;4363;11;2;8;No;1;3;3;Sí
+1864;59;Femenino;Casado;I+D;Director de Investigación;4;13257;2;9;6;No;2;4;3;No
+1865;59;Masculino;Casado;I+D;Manager I+D;3;7739;2;8;10;Sí;4;3;3;No
+1866;42;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2684;1;7;5;Sí;2;3;4;No
+1867;50;Femenino;Soltero;Ventas;Manager Ventas;3;7334;2;4;29;Sí;4;2;3;Sí
+1868;26;Masculino;Casado;Ventas;Representante de Ventas;1;2923;4;5;18;Sí;3;2;3;No
+1869;31;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8105;7;9;10;No;3;3;3;No
+1870;49;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7711;6;0;10;No;3;3;3;No
+1871;42;Masculino;Casado;I+D;Director de Investigación;4;15651;9;9;7;No;2;1;3;No
+1872;28;Femenino;Casado;Ventas;Manager Ventas;3;6845;13;0;18;No;2;4;3;No
+1873;24;Femenino;Soltero;I+D;Manager I+D;3;8009;10;3;1;Sí;4;1;3;No
+1874;41;Masculino;Soltero;I+D;Manager I+D;3;7794;0;1;7;No;4;2;4;No
+1875;40;Masculino;Casado;Ventas;Representante de Ventas;1;2420;7;6;21;No;4;2;3;No
+1876;56;Masculino;Casado;Ventas;Manager Ventas;3;7743;1;1;1;No;4;1;3;No
+1877;25;Masculino;Casado;I+D;Director de Investigación;4;12053;0;9;15;No;1;4;3;No
+1878;26;Masculino;Soltero;I+D;Científico Investigador;2;4064;6;1;4;No;3;3;3;No
+1879;22;Masculino;Casado;Ventas;Representante de Ventas;1;2249;2;4;28;No;1;1;3;No
+1880;25;Femenino;Soltero;Ventas;Representante de Ventas;1;2990;0;3;29;No;1;2;3;No
+1881;33;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;3859;0;7;20;No;1;4;3;No
+1882;48;Masculino;Casado;I+D;Técnico de Laboratorio;1;2271;0;3;10;Sí;1;2;3;No
+1883;44;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5359;14;5;23;No;3;4;3;No
+1884;46;Masculino;Soltero;Ventas;Representante de Ventas;1;2674;0;4;9;No;1;4;3;No
+1885;42;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2519;1;1;2;No;4;4;3;No
+1886;45;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;3949;3;7;28;No;2;1;3;Sí
+1887;46;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2710;2;1;14;No;4;1;3;No
+1888;53;Femenino;Casado;Ventas;Manager Ventas;3;7185;14;8;16;No;2;1;3;No
+1889;53;Femenino;Casado;Ventas;Representante de Ventas;1;2712;0;8;1;Sí;4;4;3;No
+1890;26;Femenino;Soltero;Ventas;Manager Ventas;3;9541;4;2;2;No;4;4;3;No
+1891;57;Femenino;Soltero;I+D;Manager I+D;3;8289;6;3;7;No;2;2;3;No
+1892;60;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2312;16;7;29;No;3;3;3;No
+1893;37;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2672;5;8;10;No;1;1;3;No
+1894;54;Femenino;Casado;I+D;Representante Sanitario;2;4632;9;2;22;No;4;4;3;No
+1895;42;Masculino;Casado;I+D;Técnico de Laboratorio;1;2591;0;4;20;No;3;2;3;No
+1896;30;Masculino;Casado;Ventas;Manager Ventas;3;8138;2;7;1;No;1;2;3;No
+1897;27;Masculino;Divorciado;Ventas;Manager Ventas;3;8686;2;2;13;No;3;2;3;No
+1898;56;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2625;13;6;1;Sí;3;1;3;No
+1899;60;Masculino;Soltero;Ventas;Manager Ventas;3;9563;0;7;5;Sí;1;1;3;No
+1900;43;Femenino;Casado;Ventas;Manager Ventas;3;9112;0;9;16;Sí;4;3;3;Sí
+1901;26;Femenino;Casado;Ventas;Representante de Ventas;1;2356;2;2;15;No;3;2;3;No
+1902;44;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4968;0;1;17;No;4;1;3;Sí
+1903;38;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4162;1;9;28;No;4;2;3;No
+1904;33;Femenino;Divorciado;I+D;Director de Investigación;4;15733;20;6;23;No;4;4;3;No
+1905;44;Femenino;Casado;I+D;Científico Investigador;2;4057;3;8;16;No;1;2;3;No
+1906;37;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2539;5;0;13;No;2;3;3;Sí
+1907;24;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2816;7;2;11;No;4;1;3;No
+1908;51;Femenino;Casado;I+D;Técnico de Laboratorio;1;2370;2;4;17;Sí;2;4;3;Sí
+1909;43;Femenino;Soltero;Ventas;Representante de Ventas;1;2857;0;2;17;No;2;1;3;No
+1910;30;Masculino;Soltero;I+D;Manager I+D;3;8603;1;0;2;No;3;4;3;Sí
+1911;50;Masculino;Casado;I+D;Manager I+D;3;7913;2;6;13;No;4;2;3;No
+1912;58;Femenino;Casado;Ventas;Representante de Ventas;1;2495;6;6;14;No;4;2;3;No
+1913;44;Masculino;Divorciado;I+D;Manager I+D;3;9392;3;9;11;No;4;3;3;No
+1914;34;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2315;0;7;28;No;2;3;3;No
+1915;53;Masculino;Soltero;I+D;Representante Sanitario;2;4917;4;4;10;No;1;4;3;No
+1916;44;Masculino;Soltero;I+D;Director de Investigación;4;15365;15;9;3;No;2;3;3;No
+1917;38;Masculino;Casado;Ventas;Manager Ventas;3;9382;10;4;29;No;4;3;4;No
+1918;42;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2749;10;4;27;No;4;3;4;No
+1919;23;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8436;9;0;17;No;4;3;3;No
+1920;58;Masculino;Soltero;Ventas;Manager Ventas;3;9327;2;9;15;No;2;2;4;No
+1921;27;Femenino;Casado;Recursos Humanos;Manager RRHH;3;9121;8;4;9;Sí;4;3;3;No
+1922;39;Femenino;Divorciado;I+D;Científico Investigador;2;4953;0;5;10;No;3;2;3;Sí
+1923;51;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;6891;6;0;8;No;4;2;3;No
+1924;43;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2451;6;6;21;Sí;1;1;3;Sí
+1925;54;Masculino;Casado;I+D;Director de Investigación;4;14996;0;0;13;No;3;2;3;Sí
+1926;51;Femenino;Divorciado;Ventas;Manager Ventas;3;8262;9;1;27;No;4;2;4;No
+1927;38;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4327;14;1;18;No;3;3;3;No
+1928;53;Masculino;Casado;I+D;Manager I+D;3;7204;1;4;5;Sí;4;2;3;No
+1929;35;Masculino;Divorciado;I+D;Representante Sanitario;2;4695;10;9;6;No;1;4;3;No
+1930;31;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4275;0;6;17;No;4;3;3;No
+1931;57;Femenino;Casado;Ventas;Manager Ventas;3;7452;5;0;11;Sí;3;3;3;No
+1932;55;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7917;3;9;20;Sí;1;3;3;No
+1933;30;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2812;4;0;16;No;2;1;3;Sí
+1934;49;Masculino;Divorciado;I+D;Científico Investigador;2;4593;15;0;9;Sí;1;3;3;No
+1935;32;Femenino;Divorciado;Ventas;Manager Ventas;3;7406;12;5;2;No;1;2;3;Sí
+1936;35;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4009;9;1;5;No;1;4;3;No
+1937;60;Femenino;Divorciado;Ventas;Manager Ventas;3;8197;1;0;1;No;3;3;4;No
+1938;40;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2820;14;5;4;No;1;3;3;No
+1939;36;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4853;0;1;4;No;4;4;3;No
+1940;49;Femenino;Casado;I+D;Director de Investigación;4;13037;11;5;22;Sí;1;3;3;No
+1941;45;Femenino;Casado;Ventas;Representante de Ventas;1;2507;2;9;26;No;1;1;3;No
+1942;29;Femenino;Casado;I+D;Manager I+D;3;9194;0;7;25;No;4;2;4;No
+1943;30;Masculino;Casado;I+D;Manager I+D;3;7297;6;1;3;No;4;4;3;No
+1944;54;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8289;1;8;9;Sí;2;4;3;No
+1945;54;Masculino;Casado;Ventas;Representante de Ventas;1;2436;1;7;22;Sí;1;1;3;No
+1946;40;Femenino;Soltero;Ventas;Manager Ventas;3;7147;2;9;23;No;3;2;4;No
+1947;24;Masculino;Soltero;Ventas;Manager Ventas;3;6939;0;0;12;Sí;1;1;3;No
+1948;31;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2611;1;6;10;No;1;2;3;No
+1949;22;Masculino;Casado;Recursos Humanos;Manager RRHH;3;6858;0;9;2;No;4;1;3;No
+1950;50;Masculino;Casado;I+D;Representante Sanitario;2;3987;3;5;11;Sí;2;3;3;No
+1951;55;Masculino;Casado;I+D;Director de Investigación;4;13603;0;5;10;No;1;1;3;No
+1952;34;Femenino;Casado;I+D;Científico Investigador;2;3893;6;5;22;Sí;3;4;3;No
+1953;22;Femenino;Soltero;Ventas;Manager Ventas;3;7921;1;5;6;No;1;4;3;No
+1954;55;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2239;17;9;18;No;3;4;3;No
+1955;50;Masculino;Divorciado;I+D;Manager I+D;3;7779;12;6;2;Sí;4;1;3;No
+1956;34;Masculino;Casado;I+D;Científico Investigador;2;5071;2;2;2;No;2;4;3;No
+1957;50;Femenino;Casado;I+D;Manager I+D;3;8553;9;5;10;No;1;4;3;No
+1958;60;Masculino;Soltero;Ventas;Representante de Ventas;1;2514;9;2;16;No;2;3;3;No
+1959;45;Masculino;Casado;Ventas;Representante de Ventas;1;2205;25;6;12;No;1;3;3;No
+1960;47;Femenino;Soltero;I+D;Director de Investigación;4;14933;5;6;1;No;3;2;3;No
+1961;38;Masculino;Casado;Ventas;Manager Ventas;3;7258;0;7;21;Sí;2;2;3;No
+1962;28;Masculino;Casado;I+D;Director de Investigación;4;12275;6;1;8;Sí;1;2;3;No
+1963;34;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4870;5;8;16;No;4;1;3;No
+1964;26;Masculino;Casado;I+D;Científico Investigador;2;5261;6;4;18;No;3;2;3;No
+1965;47;Femenino;Casado;Ventas;Representante de Ventas;1;2528;2;8;13;No;2;1;3;Sí
+1966;24;Masculino;Casado;I+D;Técnico de Laboratorio;1;2160;11;9;15;No;1;1;3;No
+1967;28;Femenino;Casado;I+D;Representante Sanitario;2;5211;19;4;21;Sí;2;2;3;No
+1968;60;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;3930;1;6;12;Sí;1;2;3;Sí
+1969;22;Femenino;Casado;I+D;Representante Sanitario;2;5191;0;8;8;No;3;1;4;No
+1970;38;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2467;1;3;10;No;4;3;3;No
+1971;46;Femenino;Soltero;I+D;Manager I+D;3;7823;10;1;14;No;3;4;3;No
+1972;24;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8319;6;8;5;No;2;4;3;No
+1973;36;Masculino;Divorciado;I+D;Científico Investigador;2;5332;6;1;18;No;2;4;3;Sí
+1974;50;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5240;3;2;19;No;1;3;3;No
+1975;53;Masculino;Casado;Ventas;Representante de Ventas;1;2536;5;9;15;No;3;1;4;No
+1976;47;Masculino;Soltero;Ventas;Representante de Ventas;1;2733;2;1;6;Sí;1;2;3;Sí
+1977;37;Masculino;Soltero;I+D;Representante Sanitario;2;4739;3;2;27;No;3;1;3;No
+1978;46;Masculino;Casado;Ventas;Representante de Ventas;1;2731;9;5;11;Sí;2;1;3;Sí
+1979;49;Masculino;Casado;I+D;Técnico de Laboratorio;1;2850;23;2;21;Sí;1;2;3;No
+1980;30;Masculino;Divorciado;I+D;Director de Investigación;4;12069;16;9;11;No;1;3;3;Sí
+1981;22;Masculino;Soltero;I+D;Manager I+D;3;7712;16;7;20;No;3;4;3;Sí
+1982;50;Femenino;Casado;Recursos Humanos;Manager RRHH;3;9486;3;5;20;No;4;4;3;No
+1983;43;Masculino;Soltero;Ventas;Representante de Ventas;1;2955;3;6;21;No;3;1;4;No
+1984;37;Masculino;Soltero;Ventas;Representante de Ventas;1;2134;7;0;18;Sí;4;3;3;Sí
+1985;28;Femenino;Casado;I+D;Científico Investigador;2;4142;15;2;25;No;3;4;3;No
+1986;35;Femenino;Casado;I+D;Director de Investigación;4;16769;0;2;18;No;2;3;4;No
+1987;50;Masculino;Soltero;I+D;Representante Sanitario;2;4601;2;1;10;No;1;2;3;No
+1988;40;Masculino;Soltero;I+D;Manager I+D;3;8404;0;6;2;Sí;3;1;3;No
+1989;40;Femenino;Casado;Ventas;Representante de Ventas;1;2270;5;8;26;No;2;1;3;No
+1990;23;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2907;2;3;9;No;3;3;3;No
+1991;36;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2327;2;4;14;No;1;4;3;No
+1992;24;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2290;0;2;19;Sí;3;3;3;No
+1993;32;Femenino;Divorciado;Ventas;Representante de Ventas;1;2324;2;8;10;No;4;2;3;No
+1994;51;Masculino;Casado;I+D;Representante Sanitario;2;5273;11;3;23;No;1;4;3;No
+1995;39;Femenino;Divorciado;I+D;Científico Investigador;2;4931;1;4;4;No;4;4;4;No
+1996;23;Femenino;Casado;Ventas;Manager Ventas;3;8952;7;0;29;No;2;3;3;Sí
+1997;53;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7855;5;1;29;No;2;2;3;No
+1998;29;Femenino;Divorciado;Ventas;Representante de Ventas;1;2920;11;8;6;No;3;4;3;No
+1999;43;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2815;0;1;14;No;4;1;3;No
+2000;27;Masculino;Divorciado;I+D;Director de Investigación;4;15577;22;4;4;No;4;2;3;No
+2001;33;Masculino;Divorciado;Ventas;Manager Ventas;3;9518;5;7;26;No;1;4;3;No
+2002;57;Masculino;Divorciado;I+D;Representante Sanitario;2;4401;32;2;15;No;4;3;3;No
+2003;36;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2659;14;5;16;No;4;4;3;No
+2004;49;Masculino;Soltero;I+D;Científico Investigador;2;5258;1;3;7;No;1;1;3;No
+2005;39;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9014;0;6;17;Sí;1;2;3;Sí
+2006;23;Masculino;Divorciado;I+D;Director de Investigación;4;14660;1;9;19;No;4;4;3;No
+2007;34;Masculino;Casado;I+D;Técnico de Laboratorio;1;2191;4;2;29;No;3;1;3;No
+2008;36;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8627;1;5;19;No;1;4;3;No
+2009;41;Masculino;Casado;Ventas;Manager Ventas;3;8274;1;9;17;No;1;4;3;Sí
+2010;50;Femenino;Casado;I+D;Manager I+D;3;7315;3;8;6;No;4;2;3;No
+2011;50;Masculino;Soltero;Ventas;Manager Ventas;3;9270;0;9;29;No;4;3;4;No
+2012;24;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2425;0;0;11;Sí;1;3;3;No
+2013;40;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7884;3;2;16;Sí;4;1;3;No
+2014;24;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4884;0;1;25;Sí;1;1;3;No
+2015;35;Masculino;Divorciado;I+D;Manager I+D;3;8168;3;7;8;Sí;3;1;4;No
+2016;25;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7049;3;6;11;Sí;3;2;3;No
+2017;32;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4435;3;1;7;Sí;1;3;3;No
+2018;52;Femenino;Casado;I+D;Representante Sanitario;2;3973;12;5;26;No;1;1;3;No
+2019;53;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7334;4;2;24;No;2;1;3;No
+2020;48;Femenino;Casado;Ventas;Representante de Ventas;1;2131;3;7;22;No;2;4;3;No
+2021;51;Masculino;Divorciado;I+D;Científico Investigador;2;4110;3;9;25;No;4;4;3;No
+2022;23;Masculino;Soltero;Ventas;Manager Ventas;3;7725;10;2;19;No;4;1;3;No
+2023;30;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8307;13;9;26;Sí;1;4;3;No
+2024;49;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2929;11;8;10;No;1;4;3;Sí
+2025;52;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2597;6;0;9;No;2;4;4;No
+2026;55;Masculino;Casado;I+D;Director de Investigación;4;15357;0;4;4;No;2;2;3;No
+2027;36;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2437;1;2;23;No;1;1;3;No
+2028;46;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2782;0;5;15;No;3;1;3;No
+2029;57;Masculino;Divorciado;I+D;Director de Investigación;4;14940;16;9;13;No;3;4;4;No
+2030;29;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2527;6;1;25;No;4;2;4;No
+2031;30;Masculino;Casado;Ventas;Representante de Ventas;1;2294;8;8;2;No;1;4;3;No
+2032;58;Femenino;Casado;I+D;Manager I+D;3;7649;2;5;2;No;1;2;3;No
+2033;60;Masculino;Divorciado;Ventas;Representante de Ventas;1;2668;11;6;16;No;4;1;3;No
+2034;53;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4496;1;4;9;No;2;4;4;No
+2035;38;Femenino;Casado;Ventas;Manager Ventas;3;9290;0;8;28;No;2;1;3;No
+2036;56;Femenino;Casado;I+D;Científico Investigador;2;4194;2;0;13;No;3;2;3;Sí
+2037;58;Femenino;Casado;I+D;Representante Sanitario;2;3940;5;4;3;No;1;3;3;Sí
+2038;40;Masculino;Casado;I+D;Manager I+D;3;8450;3;9;9;No;2;2;4;No
+2039;50;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;5220;11;5;13;No;3;3;3;No
+2040;28;Masculino;Casado;I+D;Técnico de Laboratorio;1;2444;0;6;21;No;3;1;3;Sí
+2041;49;Femenino;Divorciado;I+D;Representante Sanitario;2;4845;4;3;22;No;3;1;3;No
+2042;30;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2327;4;0;2;Sí;2;4;3;No
+2043;49;Masculino;Divorciado;I+D;Representante Sanitario;2;4704;1;7;8;No;2;3;3;No
+2044;27;Masculino;Soltero;I+D;Representante Sanitario;2;5064;10;9;27;No;1;2;4;No
+2045;50;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2883;8;3;9;No;1;1;4;No
+2046;38;Masculino;Casado;I+D;Representante Sanitario;2;3990;7;2;16;No;3;3;4;No
+2047;37;Masculino;Casado;Ventas;Manager Ventas;3;7797;12;6;2;No;3;2;3;No
+2048;44;Masculino;Soltero;Ventas;Representante de Ventas;1;2684;7;1;6;Sí;2;3;3;Sí
+2049;52;Femenino;Casado;Recursos Humanos;Manager RRHH;3;6897;1;7;22;Sí;2;2;4;No
+2050;24;Masculino;Soltero;Ventas;Representante de Ventas;1;2729;7;5;8;No;1;2;3;No
+2051;42;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8278;2;6;26;Sí;1;2;3;No
+2052;47;Femenino;Soltero;I+D;Manager I+D;3;7607;1;4;28;No;4;2;4;No
+2053;57;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2837;0;8;5;No;1;3;3;Sí
+2054;58;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7612;8;4;9;No;2;3;3;No
+2055;43;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9575;7;4;1;No;3;4;3;No
+2056;33;Masculino;Soltero;I+D;Representante Sanitario;2;5110;1;2;9;No;4;3;3;No
+2057;34;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2744;8;0;10;No;1;3;3;Sí
+2058;32;Femenino;Divorciado;I+D;Representante Sanitario;2;3921;14;1;23;No;1;4;3;Sí
+2059;37;Masculino;Divorciado;I+D;Manager I+D;3;9332;0;7;4;No;2;3;3;Sí
+2060;29;Masculino;Soltero;I+D;Científico Investigador;2;5069;1;0;3;No;4;2;3;No
+2061;23;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2325;8;6;10;No;1;1;3;No
+2062;51;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7898;1;4;15;No;3;1;3;No
+2063;51;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7552;5;2;11;No;2;4;4;No
+2064;33;Femenino;Casado;I+D;Técnico de Laboratorio;1;2986;0;6;14;No;4;3;3;No
+2065;31;Masculino;Soltero;I+D;Científico Investigador;2;5170;3;8;6;Sí;1;3;3;No
+2066;32;Femenino;Casado;I+D;Representante Sanitario;2;5290;8;1;12;No;1;4;3;No
+2067;36;Masculino;Casado;Ventas;Representante de Ventas;1;2815;6;7;13;Sí;4;1;4;No
+2068;37;Femenino;Soltero;Ventas;Manager Ventas;3;8077;10;8;17;No;2;2;3;No
+2069;38;Masculino;Casado;I+D;Representante Sanitario;2;4148;12;2;16;No;4;3;3;Sí
+2070;47;Femenino;Casado;Ventas;Representante de Ventas;1;2307;8;1;3;Sí;4;4;4;Sí
+2071;23;Femenino;Soltero;Ventas;Manager Ventas;3;7224;6;6;2;No;2;2;3;No
+2072;33;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4685;0;4;11;No;1;4;4;No
+2073;47;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;5273;4;4;29;No;3;4;4;No
+2074;44;Masculino;Divorciado;Ventas;Manager Ventas;3;9577;0;9;9;No;2;4;4;No
+2075;39;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7604;9;4;3;No;3;1;3;No
+2076;53;Femenino;Casado;I+D;Científico Investigador;2;4923;2;3;29;No;1;1;3;No
+2077;59;Femenino;Casado;I+D;Representante Sanitario;2;4765;4;4;18;Sí;4;4;4;Sí
+2078;24;Femenino;Casado;I+D;Manager I+D;3;8169;1;3;20;No;3;3;3;No
+2079;59;Femenino;Soltero;Ventas;Manager Ventas;3;8664;9;5;15;No;1;2;3;No
+2080;24;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2449;13;3;14;Sí;1;3;3;No
+2081;51;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9444;3;1;2;No;4;1;3;No
+2082;22;Masculino;Casado;Ventas;Manager Ventas;3;8775;11;8;17;No;4;2;3;No
+2083;51;Femenino;Divorciado;I+D;Manager I+D;3;8911;1;1;22;No;1;4;3;No
+2084;53;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7478;4;8;26;No;1;3;3;No
+2085;49;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7272;11;9;8;No;3;3;3;No
+2086;42;Masculino;Soltero;I+D;Director de Investigación;4;13832;2;5;10;No;1;4;3;No
+2087;34;Masculino;Soltero;I+D;Director de Investigación;4;15656;18;8;26;No;1;3;3;No
+2088;48;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5303;0;8;18;Sí;3;1;3;Sí
+2089;57;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7996;0;2;25;Sí;2;4;3;Sí
+2090;28;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;5044;14;0;29;No;3;3;3;No
+2091;43;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8117;0;0;19;Sí;3;4;3;No
+2092;31;Masculino;Divorciado;I+D;Científico Investigador;2;4289;28;2;8;No;4;2;3;No
+2093;60;Masculino;Casado;I+D;Manager I+D;3;8869;18;4;28;No;3;4;3;No
+2094;36;Femenino;Divorciado;I+D;Científico Investigador;2;5082;0;2;8;No;1;3;3;Sí
+2095;36;Femenino;Casado;Ventas;Representante de Ventas;1;2302;4;8;3;No;1;1;3;No
+2096;25;Masculino;Casado;Ventas;Manager Ventas;3;7654;1;8;3;Sí;1;4;3;No
+2097;53;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4604;3;2;12;No;2;4;3;No
+2098;44;Masculino;Casado;Ventas;Manager Ventas;3;7322;0;2;22;No;1;3;4;No
+2099;27;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2937;1;4;17;No;2;1;3;No
+2100;45;Femenino;Soltero;I+D;Representante Sanitario;2;4756;2;1;4;No;1;1;4;Sí
+2101;41;Masculino;Soltero;Ventas;Representante de Ventas;1;2231;3;5;17;No;3;2;3;No
+2102;58;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7315;22;6;14;No;4;2;3;No
+2103;41;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2960;9;8;19;Sí;1;3;3;No
+2104;33;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;8866;8;5;9;No;2;1;3;No
+2105;54;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2767;4;2;21;No;2;1;3;No
+2106;49;Masculino;Casado;Ventas;Representante de Ventas;1;2188;10;4;12;No;4;2;3;No
+2107;29;Femenino;Casado;I+D;Científico Investigador;2;5235;2;3;5;Sí;1;2;3;Sí
+2108;22;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2513;7;4;11;No;3;3;3;No
+2109;58;Masculino;Soltero;I+D;Científico Investigador;2;4864;30;7;20;No;1;1;3;No
+2110;43;Masculino;Soltero;Ventas;Manager Ventas;3;9487;2;7;3;Sí;1;4;3;No
+2111;27;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2212;6;5;21;No;4;2;4;No
+2112;42;Masculino;Divorciado;Ventas;Manager Ventas;3;8150;11;0;15;No;1;3;3;Sí
+2113;53;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;3903;14;7;14;No;3;1;3;No
+2114;56;Femenino;Casado;I+D;Científico Investigador;2;4611;7;7;11;No;2;1;3;No
+2115;36;Masculino;Casado;I+D;Manager I+D;3;7506;2;1;20;No;4;2;3;No
+2116;26;Femenino;Divorciado;I+D;Representante Sanitario;2;5259;2;3;8;No;3;3;3;No
+2117;27;Masculino;Soltero;Ventas;Manager Ventas;3;7915;0;1;4;No;2;4;3;No
+2118;46;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8574;8;3;27;No;4;2;3;No
+2119;50;Masculino;Soltero;Ventas;Representante de Ventas;1;2877;0;9;12;Sí;4;3;4;No
+2120;28;Masculino;Soltero;Ventas;Representante de Ventas;1;2985;11;6;8;No;2;1;3;No
+2121;34;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2565;0;8;6;Sí;2;4;4;No
+2122;59;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2523;1;7;15;No;3;3;4;Sí
+2123;39;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2191;3;8;12;No;1;4;4;No
+2124;23;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2136;8;7;16;No;1;3;3;No
+2125;29;Masculino;Casado;I+D;Manager I+D;3;8504;0;1;16;No;1;3;3;Sí
+2126;32;Masculino;Soltero;I+D;Director de Investigación;4;12220;3;6;27;No;1;3;3;No
+2127;54;Femenino;Soltero;Ventas;Manager Ventas;3;7865;3;1;21;No;1;3;3;No
+2128;59;Masculino;Soltero;I+D;Manager I+D;3;6810;1;1;20;No;3;4;3;Sí
+2129;48;Masculino;Divorciado;I+D;Científico Investigador;2;4793;0;3;20;No;4;2;3;No
+2130;41;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4495;10;0;28;Sí;3;4;3;Sí
+2131;33;Masculino;Divorciado;I+D;Director de Investigación;4;12522;4;4;4;No;3;3;3;No
+2132;52;Masculino;Divorciado;I+D;Científico Investigador;2;4291;0;5;11;No;3;4;3;No
+2133;48;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4722;9;8;13;No;4;4;3;No
+2134;53;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4859;23;9;29;No;3;4;3;No
+2135;31;Femenino;Casado;I+D;Manager I+D;3;8094;5;7;9;Sí;3;3;3;Sí
+2136;24;Femenino;Casado;Ventas;Manager Ventas;3;9051;4;1;4;No;4;4;3;Sí
+2137;48;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2223;12;0;12;No;3;1;3;Sí
+2138;56;Masculino;Casado;I+D;Técnico de Laboratorio;1;2198;18;1;9;No;1;3;3;No
+2139;52;Femenino;Casado;I+D;Científico Investigador;2;3894;8;6;13;Sí;2;4;3;No
+2140;36;Masculino;Divorciado;I+D;Director de Investigación;4;14525;3;3;16;No;3;1;3;No
+2141;37;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2742;5;9;26;No;2;4;3;No
+2142;34;Femenino;Divorciado;I+D;Manager I+D;3;7165;7;4;6;No;3;2;3;No
+2143;56;Femenino;Soltero;I+D;Manager I+D;3;8589;1;6;10;No;3;4;3;No
+2144;32;Masculino;Casado;I+D;Científico Investigador;2;4576;3;2;13;No;1;4;3;No
+2145;42;Masculino;Soltero;Ventas;Manager Ventas;3;9564;10;9;7;Sí;4;2;3;No
+2146;32;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8808;6;1;28;Sí;2;3;3;Sí
+2147;51;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8640;3;6;26;No;4;2;4;No
+2148;56;Femenino;Casado;I+D;Director de Investigación;4;14695;6;4;19;No;1;3;3;No
+2149;43;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;9592;0;0;24;No;1;2;3;No
+2150;59;Masculino;Casado;Recursos Humanos;Manager RRHH;3;9545;3;0;19;No;2;4;3;No
+2151;52;Masculino;Casado;I+D;Director de Investigación;4;14536;9;8;17;No;4;4;3;No
+2152;35;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2523;1;4;13;No;1;3;3;Sí
+2153;45;Masculino;Divorciado;I+D;Manager I+D;3;8093;1;0;13;Sí;3;3;3;No
+2154;53;Femenino;Soltero;I+D;Científico Investigador;2;4499;18;6;26;No;3;1;3;No
+2155;57;Femenino;Soltero;I+D;Director de Investigación;4;14503;1;8;28;Sí;3;1;3;Sí
+2156;53;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2364;1;0;21;No;4;4;3;No
+2157;36;Masculino;Casado;Ventas;Manager Ventas;3;9395;20;9;2;No;3;4;3;No
+2158;56;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2553;7;3;10;No;3;1;3;No
+2159;24;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;9157;7;2;22;Sí;1;1;3;No
+2160;37;Masculino;Casado;Ventas;Representante de Ventas;1;2540;11;4;13;No;1;3;3;No
+2161;26;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8811;0;6;26;Sí;3;2;3;No
+2162;42;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4355;7;7;9;Sí;3;3;3;No
+2163;31;Masculino;Casado;I+D;Representante Sanitario;2;4809;4;1;1;No;1;1;3;No
+2164;40;Femenino;Soltero;I+D;Manager I+D;3;8195;10;6;14;No;2;4;4;No
+2165;46;Masculino;Casado;Ventas;Representante de Ventas;1;2446;4;0;29;No;4;1;4;No
+2166;25;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9268;5;6;16;No;4;4;3;Sí
+2167;50;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7115;3;7;20;No;1;4;3;Sí
+2168;40;Masculino;Casado;I+D;Representante Sanitario;2;4591;3;1;15;No;4;4;3;No
+2169;23;Femenino;Casado;Ventas;Manager Ventas;3;7344;8;8;1;Sí;1;4;3;Sí
+2170;31;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;5181;5;0;17;No;1;2;4;No
+2171;46;Masculino;Soltero;I+D;Científico Investigador;2;4224;6;5;24;Sí;1;1;3;No
+2172;41;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;8573;3;0;13;No;1;3;3;Sí
+2173;40;Masculino;Casado;I+D;Científico Investigador;2;4085;4;2;27;No;2;4;3;Sí
+2174;44;Femenino;Soltero;Ventas;Representante de Ventas;1;2479;8;5;15;No;3;4;3;Sí
+2175;45;Masculino;Casado;I+D;Científico Investigador;2;5241;10;2;16;No;3;3;4;No
+2176;32;Masculino;Soltero;I+D;Director de Investigación;4;12713;7;7;16;Sí;2;3;3;Sí
+2177;55;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8656;15;4;2;Sí;4;4;3;No
+2178;49;Femenino;Soltero;Ventas;Representante de Ventas;1;2303;10;1;17;Sí;4;3;3;No
+2179;26;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7964;4;3;11;Sí;3;3;3;No
+2180;26;Masculino;Divorciado;I+D;Representante Sanitario;2;4676;6;8;8;No;4;2;3;No
+2181;42;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8416;15;3;20;No;3;3;3;No
+2182;33;Masculino;Casado;I+D;Representante Sanitario;2;4773;5;9;3;No;3;1;3;No
+2183;25;Masculino;Soltero;I+D;Manager I+D;3;8592;10;9;29;Sí;2;1;3;No
+2184;41;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7560;7;7;12;No;4;1;3;Sí
+2185;59;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4457;4;4;20;Sí;2;4;3;Sí
+2186;46;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2157;1;9;16;No;3;1;3;No
+2187;35;Masculino;Casado;I+D;Director de Investigación;4;15666;3;0;14;Sí;3;2;3;No
+2188;32;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5143;20;6;16;No;3;1;3;No
+2189;53;Femenino;Soltero;I+D;Científico Investigador;2;4138;6;2;27;No;1;4;3;No
+2190;32;Masculino;Divorciado;I+D;Representante Sanitario;2;4142;4;9;21;Sí;1;2;3;No
+2191;39;Masculino;Casado;Ventas;Representante de Ventas;1;2161;16;7;17;Sí;1;1;3;No
+2192;48;Femenino;Soltero;I+D;Representante Sanitario;2;5353;5;2;11;No;2;2;3;No
+2193;39;Masculino;Casado;I+D;Director de Investigación;4;15855;4;0;17;Sí;3;2;3;No
+2194;44;Masculino;Soltero;I+D;Manager I+D;3;7809;8;4;19;Sí;4;4;3;No
+2195;32;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4584;7;1;22;No;2;4;3;No
+2196;42;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2380;1;3;1;No;2;2;4;No
+2197;26;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2647;3;0;27;No;2;1;3;Sí
+2198;44;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8808;3;8;12;No;4;4;3;No
+2199;46;Masculino;Soltero;I+D;Científico Investigador;2;4529;2;5;15;No;3;2;3;No
+2200;31;Femenino;Casado;Ventas;Representante de Ventas;1;2889;4;7;18;No;1;3;3;No
+2201;43;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2577;3;3;28;No;3;3;3;No
+2202;40;Masculino;Soltero;Ventas;Representante de Ventas;1;2251;1;8;23;No;3;4;3;Sí
+2203;22;Femenino;Soltero;Ventas;Manager Ventas;3;8542;3;1;14;No;2;1;3;No
+2204;28;Masculino;Casado;I+D;Manager I+D;3;8094;0;8;1;No;2;3;3;Sí
+2205;25;Masculino;Soltero;I+D;Manager I+D;3;9419;5;4;13;No;2;3;3;No
+2206;22;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2467;11;5;15;No;1;3;3;No
+2207;36;Masculino;Casado;I+D;Técnico de Laboratorio;1;2477;7;2;7;No;1;1;3;Sí
+2208;33;Masculino;Casado;I+D;Director de Investigación;4;15088;2;3;15;Sí;1;1;3;No
+2209;43;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4655;0;5;20;No;3;4;3;No
+2210;43;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2452;1;6;10;No;2;4;3;Sí
+2211;38;Masculino;Casado;I+D;Técnico de Laboratorio;1;2991;4;0;14;No;4;3;4;No
+2212;50;Masculino;Casado;I+D;Representante Sanitario;2;4300;1;6;6;No;3;1;4;No
+2213;35;Femenino;Divorciado;Ventas;Representante de Ventas;1;2367;4;0;14;No;1;2;3;Sí
+2214;41;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;9220;1;4;24;No;4;3;3;Sí
+2215;54;Masculino;Soltero;I+D;Científico Investigador;2;3830;11;5;25;No;4;4;3;No
+2216;36;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4141;3;1;22;Sí;2;1;3;No
+2217;33;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4754;1;9;12;No;4;4;4;No
+2218;41;Femenino;Casado;I+D;Científico Investigador;2;4080;10;8;11;Sí;1;4;3;No
+2219;51;Masculino;Casado;I+D;Científico Investigador;2;5377;2;9;29;Sí;2;1;3;No
+2220;59;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4556;0;5;25;No;4;3;3;No
+2221;24;Masculino;Casado;Recursos Humanos;Manager RRHH;3;8472;5;6;20;No;2;1;3;No
+2222;49;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4077;5;9;22;No;4;3;3;No
+2223;47;Masculino;Casado;I+D;Representante Sanitario;2;4280;7;7;24;No;3;4;3;No
+2224;51;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2662;1;9;25;Sí;3;1;3;Sí
+2225;34;Masculino;Soltero;I+D;Científico Investigador;2;4690;3;0;19;No;1;2;3;Sí
+2226;34;Masculino;Divorciado;I+D;Director de Investigación;4;15743;1;7;2;No;3;3;3;No
+2227;23;Femenino;Divorciado;I+D;Representante Sanitario;2;4249;0;3;22;Sí;3;2;3;Sí
+2228;58;Femenino;Divorciado;Ventas;Representante de Ventas;1;2696;12;9;20;Sí;3;3;3;No
+2229;59;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2379;7;7;1;No;4;1;3;No
+2230;23;Masculino;Divorciado;I+D;Representante Sanitario;2;4749;2;5;8;Sí;4;2;4;Sí
+2231;57;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2654;5;8;25;No;2;1;3;No
+2232;47;Femenino;Casado;Ventas;Manager Ventas;3;7141;1;3;14;No;4;3;3;No
+2233;32;Masculino;Casado;Ventas;Representante de Ventas;1;2605;13;1;9;No;3;3;3;No
+2234;29;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;3843;0;1;2;No;4;3;3;No
+2235;43;Masculino;Casado;I+D;Científico Investigador;2;4614;0;4;25;No;1;3;3;No
+2236;41;Femenino;Casado;I+D;Manager I+D;3;8753;4;9;23;No;2;4;3;No
+2237;29;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2188;5;8;5;No;2;3;4;No
+2238;50;Masculino;Casado;I+D;Manager I+D;3;9428;5;2;23;No;4;2;3;No
+2239;47;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8084;0;7;29;No;3;3;4;No
+2240;51;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;5303;2;3;25;Sí;2;1;4;No
+2241;38;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2218;4;5;8;No;1;4;4;No
+2242;41;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2956;1;9;16;No;1;2;3;No
+2243;37;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7105;12;5;22;Sí;2;4;3;No
+2244;28;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2528;0;2;16;Sí;3;4;3;No
+2245;37;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;9426;4;4;13;No;3;4;3;No
+2246;48;Masculino;Casado;I+D;Científico Investigador;2;4191;7;2;20;No;4;1;3;No
+2247;44;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;3879;1;0;29;Sí;4;4;3;No
+2248;45;Femenino;Divorciado;Ventas;Representante de Ventas;1;2818;5;6;15;Sí;2;4;3;Sí
+2249;30;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2646;10;3;1;No;4;3;4;Sí
+2250;56;Masculino;Soltero;I+D;Manager I+D;3;8238;1;6;22;No;4;1;3;No
+2251;41;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;6896;14;2;3;No;4;2;3;No
+2252;58;Femenino;Casado;I+D;Director de Investigación;4;15100;4;4;6;No;1;2;3;No
+2253;38;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4095;2;4;22;No;4;2;3;No
+2254;52;Masculino;Soltero;Ventas;Manager Ventas;3;9407;3;1;14;No;2;1;3;No
+2255;29;Femenino;Soltero;I+D;Director de Investigación;4;15260;2;9;4;No;3;2;4;No
+2256;36;Femenino;Soltero;I+D;Científico Investigador;2;4938;7;1;18;Sí;4;1;3;Sí
+2257;52;Masculino;Casado;Ventas;Manager Ventas;3;7451;9;3;15;No;3;3;3;Sí
+2258;51;Masculino;Soltero;I+D;Manager I+D;3;9266;10;3;9;No;4;3;3;No
+2259;41;Masculino;Soltero;Ventas;Representante de Ventas;1;2595;25;3;18;Sí;2;1;3;Sí
+2260;60;Femenino;Casado;I+D;Técnico de Laboratorio;1;2874;9;5;3;No;1;2;3;Sí
+2261;33;Femenino;Casado;Ventas;Representante de Ventas;1;2362;5;1;10;No;2;1;3;No
+2262;38;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8915;2;5;17;Sí;1;1;3;Sí
+2263;51;Masculino;Casado;I+D;Científico Investigador;2;4729;4;6;7;No;4;4;3;No
+2264;50;Femenino;Casado;I+D;Manager I+D;3;6935;0;9;15;Sí;4;1;3;No
+2265;40;Femenino;Casado;Ventas;Representante de Ventas;1;2479;8;2;1;No;1;4;3;No
+2266;32;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4114;3;7;27;No;2;3;4;Sí
+2267;55;Masculino;Soltero;I+D;Representante Sanitario;2;4390;0;1;25;Sí;2;4;3;Sí
+2268;28;Femenino;Casado;I+D;Manager I+D;3;7873;0;7;27;No;1;1;3;No
+2269;55;Masculino;Casado;I+D;Manager I+D;3;8129;2;4;11;No;4;3;3;No
+2270;41;Femenino;Soltero;Ventas;Ejecutivo de Ventas;2;4770;5;1;17;No;1;4;4;No
+2271;59;Femenino;Casado;I+D;Científico Investigador;2;4724;3;6;5;No;4;1;4;No
+2272;45;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;6909;5;1;7;Sí;1;3;3;No
+2273;31;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8901;3;5;19;No;4;4;3;No
+2274;53;Masculino;Casado;Ventas;Manager Ventas;3;9457;6;9;25;No;1;1;3;No
+2275;36;Femenino;Soltero;I+D;Científico Investigador;2;4374;1;2;24;No;3;1;3;Sí
+2276;58;Masculino;Casado;Ventas;Manager Ventas;3;7303;0;8;29;No;4;2;3;No
+2277;41;Femenino;Casado;Ventas;Representante de Ventas;1;2597;5;2;15;Sí;2;2;3;Sí
+2278;24;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2741;3;2;3;Sí;1;4;3;Sí
+2279;58;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4894;0;4;15;No;2;4;4;No
+2280;29;Masculino;Soltero;I+D;Científico Investigador;2;4789;2;6;5;No;1;4;3;No
+2281;44;Masculino;Casado;I+D;Técnico de Laboratorio;1;2252;0;7;23;No;2;1;3;Sí
+2282;32;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2857;4;6;12;No;2;4;3;No
+2283;29;Masculino;Soltero;I+D;Representante Sanitario;2;4495;3;8;20;Sí;1;1;3;No
+2284;50;Femenino;Casado;Ventas;Manager Ventas;3;7420;5;4;5;No;1;4;3;No
+2285;51;Femenino;Casado;I+D;Director de Investigación;4;12322;9;9;3;No;2;1;3;No
+2286;31;Femenino;Casado;I+D;Técnico de Laboratorio;1;2489;2;2;9;Sí;2;1;3;Sí
+2287;60;Masculino;Soltero;Ventas;Representante de Ventas;1;2665;19;5;26;No;2;2;3;No
+2288;49;Femenino;Casado;I+D;Técnico de Laboratorio;1;2707;4;4;9;No;4;3;3;No
+2289;57;Femenino;Casado;Ventas;Manager Ventas;3;9495;5;3;7;No;4;1;3;No
+2290;34;Masculino;Divorciado;Ventas;Representante de Ventas;1;2259;6;1;26;Sí;3;4;3;No
+2291;53;Masculino;Soltero;I+D;Científico Investigador;2;5377;6;6;2;No;4;2;3;No
+2292;57;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4856;4;4;23;No;4;4;3;No
+2293;58;Femenino;Casado;I+D;Manager I+D;3;8071;3;3;23;Sí;1;4;3;No
+2294;47;Masculino;Soltero;I+D;Representante Sanitario;2;5223;0;7;27;No;3;1;3;No
+2295;43;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8744;0;8;21;Sí;3;1;3;No
+2296;25;Masculino;Casado;Ventas;Representante de Ventas;1;2430;2;8;16;No;4;3;3;No
+2297;52;Femenino;Soltero;Ventas;Manager Ventas;3;9275;2;2;9;No;1;1;3;No
+2298;39;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4874;2;2;13;No;1;1;4;No
+2299;59;Femenino;Divorciado;I+D;Técnico de Laboratorio;1;2736;0;4;28;No;3;3;3;Sí
+2300;45;Masculino;Divorciado;I+D;Director de Investigación;4;16292;8;4;27;No;1;4;3;Sí
+2301;44;Masculino;Soltero;Ventas;Representante de Ventas;1;2517;11;9;19;No;2;3;3;Sí
+2302;43;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2699;16;1;20;No;4;3;3;No
+2303;23;Femenino;Divorciado;Ventas;Representante de Ventas;1;2776;4;0;17;No;2;3;3;No
+2304;52;Masculino;Casado;I+D;Técnico de Laboratorio;1;2522;7;7;6;Sí;3;2;3;No
+2305;32;Masculino;Soltero;I+D;Científico Investigador;2;3956;11;2;4;No;3;4;3;No
+2306;49;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2800;3;0;1;No;1;2;3;No
+2307;53;Masculino;Soltero;I+D;Manager I+D;3;6933;2;0;18;No;1;2;4;Sí
+2308;26;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2753;16;1;19;No;3;1;3;No
+2309;59;Femenino;Casado;I+D;Representante Sanitario;2;5259;4;5;9;No;3;3;3;No
+2310;31;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2428;4;5;13;No;2;3;3;No
+2311;45;Masculino;Soltero;Ventas;Manager Ventas;3;7085;1;2;8;Sí;2;2;4;Sí
+2312;56;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2328;0;3;23;Sí;1;1;3;No
+2313;44;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2616;11;1;13;No;2;1;3;No
+2314;38;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2949;5;1;15;Sí;1;1;4;No
+2315;22;Masculino;Casado;I+D;Director de Investigación;4;14410;2;6;11;No;1;4;3;Sí
+2316;52;Masculino;Soltero;I+D;Científico Investigador;2;4002;1;0;12;Sí;4;2;3;No
+2317;52;Masculino;Divorciado;I+D;Científico Investigador;2;4813;4;6;14;No;1;4;3;Sí
+2318;55;Masculino;Divorciado;I+D;Científico Investigador;2;4979;5;0;4;No;2;1;3;No
+2319;30;Masculino;Divorciado;Ventas;Representante de Ventas;1;2469;1;5;1;Sí;3;1;4;No
+2320;43;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4961;11;2;24;No;3;1;3;No
+2321;34;Masculino;Divorciado;Ventas;Representante de Ventas;1;2409;0;7;4;No;2;3;4;Sí
+2322;46;Femenino;Soltero;Ventas;Manager Ventas;3;9009;2;5;19;Sí;3;2;4;Sí
+2323;39;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7755;6;1;9;No;1;3;3;No
+2324;33;Femenino;Casado;Ventas;Manager Ventas;3;7517;1;7;10;No;3;4;3;No
+2325;38;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2894;10;4;4;No;2;3;3;No
+2326;36;Masculino;Divorciado;I+D;Científico Investigador;2;4688;8;7;20;Sí;3;2;3;No
+2327;36;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;4274;9;7;9;Sí;1;3;3;No
+2328;36;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;9418;0;5;13;No;1;1;3;No
+2329;60;Femenino;Casado;I+D;Técnico de Laboratorio;1;2729;0;1;12;Sí;2;4;3;No
+2330;34;Masculino;Casado;I+D;Manager I+D;3;7417;2;7;11;Sí;2;4;3;No
+2331;38;Masculino;Casado;I+D;Manager I+D;3;8520;4;5;12;No;2;1;3;No
+2332;53;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2886;8;5;18;Sí;4;1;4;Sí
+2333;30;Masculino;Soltero;Ventas;Manager Ventas;3;8749;10;7;12;No;4;1;3;No
+2334;41;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2339;7;0;16;No;1;2;4;No
+2335;47;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8616;15;1;5;No;4;3;3;No
+2336;48;Femenino;Divorciado;I+D;Manager I+D;3;8533;8;8;20;No;4;4;3;No
+2337;42;Masculino;Divorciado;Ventas;Manager Ventas;3;9098;2;7;25;Sí;3;3;3;No
+2338;39;Femenino;Divorciado;I+D;Científico Investigador;2;4105;1;6;12;No;4;1;3;No
+2339;34;Masculino;Soltero;Ventas;Manager Ventas;3;8758;7;6;21;Sí;3;1;3;No
+2340;37;Femenino;Divorciado;Ventas;Manager Ventas;3;6876;1;4;25;Sí;2;3;3;Sí
+2341;30;Masculino;Casado;Ventas;Manager Ventas;3;8749;0;1;11;Sí;3;4;3;No
+2342;33;Femenino;Casado;I+D;Técnico de Laboratorio;1;2965;4;5;9;No;3;2;3;No
+2343;59;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2277;10;9;18;No;2;3;3;No
+2344;40;Masculino;Divorciado;I+D;Científico Investigador;2;4315;0;2;25;No;2;1;3;No
+2345;28;Femenino;Casado;I+D;Manager I+D;3;8432;9;3;3;Sí;1;1;3;No
+2346;56;Femenino;Soltero;I+D;Manager I+D;3;8850;10;9;20;No;1;2;3;No
+2347;39;Masculino;Casado;I+D;Científico Investigador;2;4367;3;1;17;Sí;1;3;4;Sí
+2348;37;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2706;0;1;14;Sí;1;2;4;Sí
+2349;60;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;9317;1;7;1;No;3;2;4;No
+2350;25;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4969;7;7;17;No;3;4;3;No
+2351;46;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2747;7;9;25;No;1;4;3;No
+2352;53;Masculino;Divorciado;I+D;Manager I+D;3;7869;13;5;27;Sí;4;1;3;No
+2353;34;Femenino;Casado;I+D;Director de Investigación;4;16366;5;4;8;No;1;3;3;No
+2354;38;Femenino;Soltero;I+D;Científico Investigador;2;4261;0;7;5;Sí;4;4;3;No
+2355;58;Masculino;Soltero;I+D;Científico Investigador;2;4148;0;3;5;No;2;1;3;No
+2356;27;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2443;7;3;9;Sí;3;3;3;No
+2357;40;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8620;1;4;3;Sí;3;1;3;Sí
+2358;34;Femenino;Divorciado;I+D;Representante Sanitario;2;5182;2;0;19;No;4;4;3;No
+2359;47;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;4033;4;0;23;No;1;1;3;No
+2360;35;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2837;0;1;9;Sí;3;3;3;No
+2361;52;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;9075;1;7;22;No;4;3;3;No
+2362;25;Masculino;Soltero;Ventas;Representante de Ventas;1;2638;3;6;18;No;2;1;3;Sí
+2363;60;Masculino;Casado;I+D;Manager I+D;3;8929;1;9;16;No;2;3;4;No
+2364;29;Masculino;Soltero;I+D;Representante Sanitario;2;4111;0;8;1;No;3;1;3;Sí
+2365;46;Masculino;Soltero;I+D;Representante Sanitario;2;4092;7;4;2;No;1;3;3;No
+2366;34;Femenino;Casado;Ventas;Manager Ventas;3;9215;10;1;14;Sí;4;1;4;No
+2367;53;Masculino;Casado;I+D;Representante Sanitario;2;4609;1;6;14;No;3;1;3;No
+2368;59;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7488;8;7;1;No;2;1;3;No
+2369;59;Femenino;Casado;Ventas;Manager Ventas;3;8728;2;6;26;Sí;1;2;3;No
+2370;49;Masculino;Casado;Ventas;Ejecutivo de Ventas;2;5229;4;6;26;No;4;3;3;No
+2371;51;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2678;11;4;25;No;3;4;3;Sí
+2372;24;Masculino;Divorciado;Ventas;Representante de Ventas;1;2428;8;1;16;Sí;4;1;3;No
+2373;49;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8153;9;5;15;Sí;1;2;3;No
+2374;24;Masculino;Casado;I+D;Director de Investigación;4;15586;0;3;26;No;1;4;3;No
+2375;55;Masculino;Casado;Ventas;Representante de Ventas;1;2184;0;9;15;Sí;2;1;4;Sí
+2376;37;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;7408;13;1;12;Sí;1;4;3;No
+2377;43;Femenino;Divorciado;I+D;Manager I+D;3;8095;2;8;16;No;3;2;3;No
+2378;53;Masculino;Soltero;I+D;Manager I+D;3;8491;2;6;14;No;4;4;4;No
+2379;59;Femenino;Divorciado;I+D;Científico Investigador;2;4359;7;5;29;Sí;1;1;3;No
+2380;29;Femenino;Soltero;I+D;Manager I+D;3;7635;10;4;24;No;1;4;3;No
+2381;29;Femenino;Divorciado;Ventas;Ejecutivo de Ventas;2;3890;11;2;15;No;3;4;3;No
+2382;27;Masculino;Divorciado;I+D;Director de Investigación;4;12059;2;9;23;Sí;4;1;3;No
+2383;35;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7580;11;9;15;No;4;2;3;No
+2384;53;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4660;0;3;19;No;2;2;3;No
+2385;56;Masculino;Casado;I+D;Representante Sanitario;2;4701;0;2;8;No;2;4;3;Sí
+2386;31;Masculino;Casado;I+D;Representante Sanitario;2;4603;5;7;2;No;4;3;3;Sí
+2387;24;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2483;0;2;2;No;3;4;3;No
+2388;33;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4222;2;6;27;No;3;3;4;Sí
+2389;52;Femenino;Casado;Recursos Humanos;Manager RRHH;3;7921;6;6;10;No;2;4;3;No
+2390;50;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2246;2;6;3;No;1;2;4;No
+2391;26;Femenino;Divorciado;Ventas;Manager Ventas;3;7122;1;6;23;Sí;3;4;3;No
+2392;46;Masculino;Casado;Ventas;Representante de Ventas;1;2387;1;1;17;Sí;1;4;3;No
+2393;52;Femenino;Casado;Ventas;Representante de Ventas;1;2995;3;9;8;No;3;3;3;No
+2394;42;Masculino;Divorciado;I+D;Representante Sanitario;2;4339;3;2;28;Sí;4;2;3;No
+2395;41;Femenino;Casado;I+D;Representante Sanitario;2;5299;9;9;23;Sí;2;3;3;No
+2396;60;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7898;8;8;4;Sí;1;4;3;Sí
+2397;43;Masculino;Casado;I+D;Representante Sanitario;2;4516;3;2;14;No;1;1;3;No
+2398;25;Masculino;Divorciado;Ventas;Representante de Ventas;1;2822;11;1;21;No;4;4;3;No
+2399;34;Masculino;Soltero;I+D;Representante Sanitario;2;3972;0;8;10;Sí;3;4;4;Sí
+2400;41;Femenino;Casado;I+D;Director de Investigación;4;12793;1;9;29;No;1;3;3;Sí
+2401;34;Masculino;Casado;Ventas;Manager Ventas;3;9526;10;8;1;No;3;1;3;No
+2402;38;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4621;2;3;4;No;4;1;3;No
+2403;57;Masculino;Soltero;Ventas;Representante de Ventas;1;2163;23;8;1;Sí;2;3;3;Sí
+2404;54;Masculino;Casado;I+D;Técnico de Laboratorio;1;2166;3;2;17;No;1;2;3;Sí
+2405;22;Masculino;Casado;I+D;Director de Investigación;4;16345;9;6;26;No;3;1;3;No
+2406;36;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2889;3;6;17;No;1;1;3;No
+2407;34;Masculino;Divorciado;Recursos Humanos;Especialista RRHH;1;2526;3;7;7;Sí;3;3;4;No
+2408;38;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2267;2;9;23;No;3;2;3;No
+2409;45;Masculino;Soltero;I+D;Técnico de Laboratorio;1;2851;7;3;20;No;3;2;4;No
+2410;29;Femenino;Soltero;Recursos Humanos;Manager RRHH;3;7708;4;2;15;No;4;4;3;No
+2411;48;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4485;17;2;13;No;2;4;3;No
+2412;44;Masculino;Casado;Ventas;Manager Ventas;3;8710;1;4;28;No;1;3;3;No
+2413;29;Femenino;Soltero;Ventas;Manager Ventas;3;7789;0;0;2;No;2;2;3;No
+2414;29;Femenino;Casado;Ventas;Representante de Ventas;1;2675;2;9;28;No;3;3;3;No
+2415;47;Masculino;Divorciado;I+D;Manager I+D;3;9278;5;2;19;No;3;4;3;No
+2416;34;Femenino;Casado;Recursos Humanos;Manager RRHH;3;9032;11;5;24;Sí;2;3;3;Sí
+2417;60;Masculino;Divorciado;Ventas;Ejecutivo de Ventas;2;4426;2;2;13;No;2;3;3;No
+2418;58;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4278;6;4;24;No;1;1;4;No
+2419;49;Masculino;Soltero;I+D;Director de Investigación;4;13299;2;8;11;No;3;1;3;No
+2420;46;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2430;5;1;27;No;2;1;4;No
+2421;37;Masculino;Divorciado;I+D;Representante Sanitario;2;4602;12;1;22;No;4;4;3;No
+2422;23;Femenino;Casado;I+D;Manager I+D;3;7966;1;5;15;No;3;3;4;No
+2423;39;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4034;3;5;10;Sí;3;1;3;No
+2424;38;Masculino;Soltero;Ventas;Ejecutivo de Ventas;2;4082;30;7;9;No;1;1;3;No
+2425;51;Masculino;Casado;Recursos Humanos;Manager RRHH;3;7760;12;1;27;No;4;1;3;No
+2426;60;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8373;4;8;28;No;1;4;3;No
+2427;34;Masculino;Soltero;Ventas;Representante de Ventas;1;2643;4;1;9;No;4;4;3;No
+2428;53;Masculino;Soltero;Recursos Humanos;Manager RRHH;3;8161;2;0;20;No;1;3;3;No
+2429;50;Masculino;Casado;I+D;Director de Investigación;4;15520;4;9;28;No;4;3;3;No
+2430;51;Femenino;Soltero;Recursos Humanos;Especialista RRHH;1;2770;11;1;1;No;4;3;3;No
+2431;39;Femenino;Soltero;I+D;Científico Investigador;2;4498;6;6;17;No;4;1;3;No
+2432;34;Masculino;Casado;I+D;Científico Investigador;2;4020;2;7;12;No;2;2;3;Sí
+2433;42;Masculino;Casado;I+D;Director de Investigación;4;14497;1;4;10;No;3;4;3;Sí
+2434;51;Femenino;Casado;I+D;Técnico de Laboratorio;1;2458;1;5;5;No;4;1;4;No
+2435;42;Femenino;Casado;Ventas;Ejecutivo de Ventas;2;4042;1;0;29;No;2;1;3;Sí
+2436;38;Femenino;Divorciado;Ventas;Representante de Ventas;1;2984;0;5;18;No;2;3;3;No
+2437;40;Femenino;Soltero;I+D;Director de Investigación;4;13711;3;7;15;No;1;3;4;No
+2438;36;Femenino;Soltero;I+D;Representante Sanitario;2;4810;0;2;6;No;3;1;3;Sí
+2439;30;Masculino;Casado;Ventas;Manager Ventas;3;8172;1;0;7;No;3;4;3;No
+2440;31;Masculino;Soltero;I+D;Representante Sanitario;2;4049;4;3;17;No;1;4;3;No
+2441;52;Femenino;Casado;Recursos Humanos;Especialista RRHH;1;2173;1;0;6;No;3;1;3;No
+2442;44;Masculino;Casado;Ventas;Representante de Ventas;1;2672;0;7;8;No;1;2;3;Sí
+2443;51;Masculino;Divorciado;I+D;Técnico de Laboratorio;1;2341;2;4;12;No;2;2;3;Sí
+2444;54;Masculino;Divorciado;I+D;Director de Investigación;4;13093;1;0;21;No;2;4;3;No
+2445;30;Femenino;Divorciado;Recursos Humanos;Especialista RRHH;1;2962;4;7;14;Sí;4;3;3;Sí
+2446;22;Femenino;Soltero;Ventas;Representante de Ventas;1;2529;0;8;12;Sí;1;2;3;Sí
+2447;56;Masculino;Divorciado;I+D;Científico Investigador;2;3871;8;9;23;No;2;2;4;Sí
+2448;32;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2422;14;1;10;Sí;2;3;3;No
+2449;55;Femenino;Casado;Recursos Humanos;Manager RRHH;3;8436;8;8;22;No;1;2;4;No
+2450;37;Masculino;Casado;I+D;Manager I+D;3;7719;4;7;20;No;2;1;4;No
+2451;30;Masculino;Soltero;I+D;Director de Investigación;4;12031;11;6;15;Sí;3;2;3;No
+2452;53;Femenino;Casado;I+D;Manager I+D;3;8044;7;2;7;Sí;2;3;3;No
+2453;36;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2217;0;1;26;Sí;1;1;3;Sí
+2454;33;Masculino;Soltero;I+D;Manager I+D;3;8533;3;6;9;No;3;2;4;No
+2455;54;Femenino;Divorciado;Ventas;Manager Ventas;3;8534;11;4;10;No;3;4;3;No
+2456;35;Masculino;Soltero;Recursos Humanos;Especialista RRHH;1;2158;2;5;10;No;2;1;4;No
+2457;29;Femenino;Soltero;I+D;Manager I+D;3;7613;0;3;16;No;4;1;3;Sí
+2458;29;Masculino;Casado;I+D;Director de Investigación;4;13927;8;1;29;No;3;4;3;No
+2459;48;Masculino;Divorciado;Ventas;Manager Ventas;3;8340;9;8;7;Sí;1;4;3;Sí
+2460;33;Masculino;Soltero;I+D;Director de Investigación;4;13350;1;2;28;No;4;2;3;No
+2461;22;Masculino;Casado;I+D;Técnico de Laboratorio;1;2376;4;6;5;No;4;2;3;Sí
+2462;32;Femenino;Divorciado;I+D;Representante Sanitario;2;5373;1;7;23;No;3;3;3;No
+2463;60;Femenino;Soltero;Ventas;Manager Ventas;3;6917;7;1;3;No;2;3;3;Sí
+2464;52;Femenino;Soltero;I+D;Director de Investigación;4;16746;1;5;18;No;4;1;3;No
+2465;38;Masculino;Casado;Recursos Humanos;Especialista RRHH;1;2166;2;7;11;Sí;2;4;4;No
+2466;54;Femenino;Casado;Ventas;Manager Ventas;3;7607;11;6;15;No;3;4;4;No
+2467;53;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;8182;3;2;21;No;1;3;3;No
+2468;50;Femenino;Soltero;I+D;Técnico de Laboratorio;1;2250;6;0;20;Sí;4;1;3;No
+2469;42;Femenino;Divorciado;Recursos Humanos;Manager RRHH;3;7177;3;5;5;Sí;1;1;3;No
+2470;42;Masculino;Divorciado;Recursos Humanos;Manager RRHH;3;7517;2;7;24;Sí;2;3;3;No
